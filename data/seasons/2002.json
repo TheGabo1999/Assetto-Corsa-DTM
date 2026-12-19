@@ -1,0 +1,681 @@
+{
+  "year": 2001,
+  "title": "Temporada 2001 del DTM",
+  "manufacturers": ["Mercedes-Benz", "Opel", "Audi"],
+
+  "intro": "La temporada 2001 del DTM fue la segunda del campeonato Deutsche Tourenwagen Masters desde la desaparición de la serie original en 1996. Se celebraron diez pruebas de 40 minutos cada una en cada fin de semana de competición.",
+
+  "preseason": "",
+
+  "regulations": {
+    "general": "El AMG-Mercedes CLK-DTM 2001 es una evolución agresiva del modelo anterior. Se ha trabajado exhaustivamente en la aerodinámica del frontal y en la refrigeración de los frenos, buscando solucionar los problemas de consistencia que sufrió Federico Schuin en la segunda mitad del 2000. La marca de la estrella mantiene su columna vertebral, pero con una apuesta clara por la juventud y la competencia interna. Federico Schuin y Alejandro Aroca (que llega desde Opel tras un año con destellos) forman el equipo 'Dream Team' en D2 AMG. Además, han reforzado sus equipos satélites como Eschmann y Original-Teile con pilotos experimentados para saturar la zona de puntos y jugar la baza táctica contra sus rivales. Mercedes llega como el claro favorito. Tienen más coches en parrilla, el coche más equilibrado y han 'robado' talento clave a su competencia directa.",
+    "technical": "El Opel Astra V8 Coupé 2001 presenta una batalla más ancha y un centro de gravedad rebajado. Los ingenieros de Rüsselsheim se han centrado en la entrega de potencia del motor V8 para intentar igualar la velocidad punta de los Mercedes en las largas rectas de circuitos como Hockenheim o Lausitzring. El OPC Team Holzer sigue siendo el estandarte, manteniendo al campeón Cristian Fonsi y a Andrews Lozano, pero la baja de Alejandro Aroca ha dejado un hueco difícil de llenar. Han ascendido a Gabriel Fava a un rol más protagonista y confían en que el Team Phoenix con Daniel Barrientos y Joao Falico de un paso adelante para apoyar a los líderes. Destaca también la continuidad de Valerio Bertolotti en el Euroteam, el 'caballo negro' que sorprendió a todos el año pasado. Hay dudas sobre si el Astra ha evolucionado lo suficiente. La marca depende excesivamente de que Fonsi mantenga su estado de gracia, ya que la profundidad de su banquillo parece algo inferior a la de Mercedes este año.",
+    "sporting": "El Audi TT-R DTM 2001 es, visualmente, el coche más radical de la parrilla. Al ser un concepto de carrocería más compacto, Audi ha optimizado el reparto de pesos. Han abandonado el conservadurismo del año pasado por una configuración mucho más agresiva que debería favorecerles en circuitos revirados como Donington Park o el A1-Ring. El Team Abt Sportsline ha hecho una limpieza profunda y una apuesta por la renovación. La llegada de Angel Valera y Renato Gamboni al equipo principal es una declaración de intenciones: quieren ganar ya. Además, la creación del Abt Sportsline Junior con jóvenes como Sebastiano Elivar y Javier Valera asegura datos constantes para el desarrollo del coche, algo de lo que carecieron el año pasado al tener menos unidades en pista. Audi es la gran incógnita. Si el TT-R ha solucionado sus problemas de fiabilidad y tracción, podrían ser los jueces del campeonato y arrebatarle victorias a los dos gigantes."
+  },
+
+  "championship": {
+    "winner": "Cristian Fonsi",
+    "points": 130,
+    "team": "Opel Team Holzer",
+    "car": "Opel Astra V8 Coupé DTM 2000"
+  },
+
+  "standings": {
+    "rounds": [
+  { "code": "HOC", "country": "DE" },
+  { "code": "NUR", "country": "DE" },
+  { "code": "OSC", "country": "DE" },
+  { "code": "SAC", "country": "DE" },
+  { "code": "DON", "country": "GB" },
+  { "code": "LAU", "country": "DE" },
+  { "code": "NUR", "country": "DE" },
+  { "code": "A1R", "country": "AT" },
+  { "code": "ZAN", "country": "NL" },
+  { "code": "HOC", "country": "DE" }
+  ],
+    "drivers": [
+      {
+        "pos": 1,
+        "name": "Federico Schuin",
+        "country": "AR",
+        "results": [2, 4, 1, 1, 2, 6, 4, 8, 2, 3],
+        "points": 126
+      },
+      {
+        "pos": 2,
+        "name": "Alejandro Aroca",
+        "country": "ES",
+        "results": [1, 5, 8, 2, 3, 1, 3, 4, 5, 2],
+        "points": 123
+      },
+      {
+        "pos": 3,
+        "name": "Angel Valera",
+        "country": "ES",
+        "results": ["Ret", 3, 2, "Ret", 14, 5, 10, 1, 4, 5],
+        "points": 74
+      },
+      {
+        "pos": 4,
+        "name": "Renato Gamboni",
+        "country": "AR",
+        "results": ["Ret", 1, 5, 3, "Ret", 19, 5, "Ret", 1, 15],
+        "points": 68
+      },
+      {
+        "pos": 5,
+        "name": "Gabriel Fava",
+        "country": "AR",
+        "results": [8, 8, "Ret", "Ret", "Ret", 4, 2, 2, 15, 1],
+        "points": 66
+      },
+      {
+        "pos": 6,
+        "name": "Juan Manuel Robaina",
+        "country": "UY",
+        "results": [4, 2, "Ret", 4, 4, 2, 14, 10, 8, "Ret"],
+        "points": 64
+      },
+      {
+        "pos": 7,
+        "name": "Marco Zamora",
+        "country": "VE",
+        "results": ["Ret", "Ret", "Ret", 5, 1, 12, 1, 5, 7, "Ret"],
+        "points": 60
+      },
+      {
+        "pos": 8,
+        "name": "Sebastiano Elivar",
+        "country": "EC",
+        "results": [3, 6, 3, "Ret", "Ret", 7, 7, 7, 6, 4],
+        "points": 58
+      },
+      {
+        "pos": 9,
+        "name": "Cristian Fonsi",
+        "country": "AR",
+        "results": [5, 10, 4, 17, 10, 8, 6, 16, 3, 11],
+        "points": 41
+      },
+      {
+        "pos": 10,
+        "name": "Andrews Lozano",
+        "country": "CO",
+        "results": [9, 7, 14, 6, "Ret", 3, 11, 3, 14, "Ret"],
+        "points": 36
+      },
+      {
+        "pos": 11,
+        "name": "Martin Acuña",
+        "country": "AR",
+        "results": [17, 11, 6, 7, 6, 9, 8, 11, 11, 7],
+        "points": 25
+      },
+      {
+        "pos": 12,
+        "name": "Diego Fernandez",
+        "country": "ES",
+        "results": [11, "Ret", 10, 13, 5, 14, 16, "Ret", 19, 6],
+        "points": 15
+      },
+      {
+        "pos": 13,
+        "name": "Matias Sena",
+        "country": "UY",
+        "results": [7, "Ret", "Ret", 9, 9, 10, 17, 12, "Ret", 12],
+        "points": 9
+      },
+      {
+        "pos": 14,
+        "name": "Isaac Moreno",
+        "country": "EC",
+        "results": [6, 9, "Ret", "Ret", "Ret", 16, "", "", "", 17],
+        "points": 8
+      },
+      {
+        "pos": 15,
+        "name": "Mauricio Guerrero",
+        "country": "MX",
+        "results": ["", "", "", "", "", "", "", 6, 9, 16],
+        "points": 8
+      },
+      {
+        "pos": 16,
+        "name": "Valerio Bertolotti",
+        "country": "IT",
+        "results": [14, 16, 13, 14, 7, 11, 15, 15, "Ret", 8],
+        "points": 7
+      },
+      {
+        "pos": 17,
+        "name": "Oscar Cardenas",
+        "country": "CO",
+        "results": [18, 12, 7, 8, "Ret", 22, 18, 17, "Ret", "Ret"],
+        "points": 7
+      },
+      {
+        "pos": 18,
+        "name": "Benjamin Meneses",
+        "country": "CL",
+        "results": [12, 17, 9, "Ret", 15, 20, 9, 13, 16, 14],
+        "points": 4
+      },
+      {
+        "pos": 19,
+        "name": "Xabier Sanchez",
+        "country": "ES",
+        "results": ["Ret", 19, 16, 11, 8, 21, "Ret", 14, 12, "Ret"],
+        "points": 3
+      },
+      {
+        "pos": 20,
+        "name": "Fabian Vazquez",
+        "country": "CO",
+        "results": [13, 15, 11, 12, 13, 17, 13, 9, 13, 10],
+        "points": 3
+      },
+      {
+        "pos": 21,
+        "name": "Daniel Barrientos",
+        "country": "CO",
+        "results": [15, 18, 12, 16, 11, 13, 12, "Ret", 10, 9],
+        "points": 3
+      },
+      {
+        "pos": 22,
+        "name": "Javier Valera",
+        "country": "ES",
+        "results": [10, 13, "Ret", 10, "Ret", 18,"Ret", "", "", ""],
+        "points": 2
+      },
+      {
+        "pos": 23,
+        "name": "Joao Falico",
+        "country": "BR",
+        "results": [16, 14, 15, 15, 12, 15, 19, "Ret", 18, ""],
+        "points": 0
+      },
+      {
+        "pos": 24,
+        "name": "Mick Fernandez",
+        "country": "AR",
+        "results": ["", "", "", "", "", "","Ret", 18, 17, 13],
+        "points": 0
+      }
+    ]
+  },
+
+  "drivers": [
+    {
+      "number": 1,
+      "name": "Cristian Fonsi",
+      "id": "cristian-fonsi",
+      "team": "OPC Team Holzer",
+      "manufacturer": "Opel",
+      "car": "Opel Astra V8 Coupé 2001",
+      "points": 41,
+      "championshipPosition": 9,
+      "wins": 0,
+      "podiums": 1,
+      "bestResult": "3º",
+      "summary": "Campeón destronado. El 2001 fue una pesadilla para Fonsi. Pasar de ser el rey absoluto en el 2000 a un noveno puesto con apenas 41 puntos es un golpe durísimo a su prestigio. Nunca encontró el ritmo del nuevo Opel Astra y se vio superado por su compañero Fava. Una temporada para el olvido.",
+      "image": "assets/drivers/fonsi_2001.jpg"
+    },
+    {
+      "number": 2,
+      "name": "Andrews Lozano",
+      "id": "andrews-lozano",
+      "team": "OPC Team Holzer",
+      "manufacturer": "Opel",
+      "car": "Opel Astra V8 Coupé 2001",
+      "points": 36,
+      "championshipPosition": 10,
+      "wins": 0,
+      "podiums": 2,
+      "bestResult": "3º",
+      "summary": "Flashes de talento, mar de dudas. Lozano tuvo un año gris. Sus podios en Lausitzring y A1-Ring fueron un espejismo en medio de abandonos y carreras dificiles. Acabó con 36 puntos siendo superado por ambos de sus compañeros.",
+      "image": "assets/drivers/lozano_2001.jpg"
+    },
+    {
+      "number": 3,
+      "name": "Federico Schuin",
+      "id": "federico-schuin",
+      "team": "D2 AMG-Mercedes",
+      "manufacturer": "Mercedes-Benz",
+      "car": "AMG-Mercedes CLK-DTM 2001",
+      "points": 126,
+      "championshipPosition": 1,
+      "wins": 2,
+      "podiums": 6,
+      "bestResult": "1º",
+      "summary": "El nuevo monarca. Tras quedarse a las puertas de la gloria en el año 2000, Schuin regresó con una sed de victoria insaciable. Su temporada fue un ejercicio de madurez; no solo fue rápido, sino inteligente. Con 126 puntos y victorias clave en Sachsenring y Donington, supo cuándo atacar y cuándo conservar. Se quitó la espina del año pasado y demostró que es uno de los pilotos más completos del DTM.",
+      "image": "assets/drivers/schuin_2001.jpg"
+    },
+    {
+      "number": 4,
+      "name": "Alejandro Aroca",
+      "id": "alejandro-aroca",
+      "team": "D2 AMG-Mercedes",
+      "manufacturer": "Mercedes-Benz",
+      "car": "AMG-Mercedes CLK-DTM 2001",
+      "points": 123,
+      "championshipPosition": 2,
+      "wins": 2,
+      "podiums": 6,
+      "bestResult": "1º",
+      "summary": "Lo de Aroca fue heroico y trágico a la vez. Perder el título por solo 3 puntos ante su compañero de equipo es un trago amargo. Fue el que mas veces subió al podio (6), pero esa regularidad no fue suficiente para contrarrestar la velocidad de Schuin. 2002 promete ser el año para él.",
+      "image": "assets/drivers/aroca_2001.jpg"
+    },
+    {
+      "number": 5,
+      "name": "Juan Manuel Robaina",
+      "id": "juan-manuel-robaina",
+      "team": "Warsteiner AMG-Mercedes",
+      "manufacturer": "Mercedes-Benz",
+      "car": "AMG-Mercedes CLK-DTM 2001",
+      "points": 64,
+      "championshipPosition": 6,
+      "wins": 0,
+      "podiums": 2,
+      "bestResult": "2º",
+      "summary": "El obrero del asfalto. Robaina es el piloto que todo jefe de equipo quiere: no hace ruido, pero siempre está. Sumó 64 puntos sin ganar una sola carrera, basando su éxito en podios y puestos de vanguardia. Fue la pieza clave para que Mercedes dominara el campeonato de marcas, aunque le faltó ese 'instinto asesino' para subir al escalón más alto.",
+      "image": "assets/drivers/robaina_2001.jpg"
+    },
+    {
+      "number": 6,
+      "name": "Martin Acuña",
+      "id": "martin-acuña",
+      "team": "Warsteiner AMG-Mercedes",
+      "manufacturer": "Mercedes-Benz",
+      "car": "AMG-Mercedes CLK-DTM 2001",
+      "points": 25,
+      "championshipPosition": 11,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "6º",
+      "summary": "Un paso atrás. Tras su gran año 2000 donde incluso ganó una carrera, Acuña se desinfló en 2001. Con solo 25 puntos, estuvo lejos de la pelea por los podios. Mercedes esperaba mucho más de él, y su temporada se resume en una lucha constante por arañar puntos en la zona media.",
+      "image": "assets/drivers/acuña_2001.jpg"
+    },
+    {
+      "number": 7,
+      "name": "Daniel Barrientos",
+      "id": "daniel-barrientos",
+      "team": "OPC Team Phoenix",
+      "manufacturer": "Opel",
+      "car": "Opel Astra V8 Coupé 2001",
+      "points": 3,
+      "championshipPosition": 21,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "9º",
+      "summary": "Decepción total. Barrientos fue una sombra de lo que se esperaba. Con un Opel oficial del Team Phoenix, solo pudo sumar 3 puntos al final del campeonato. Una de las mayores decepciones del año considerando el potencial de su montura.",
+      "image": "assets/drivers/barrientos_2001.jpg"
+    },
+    {
+      "number": 8,
+      "name": "Joao Falico",
+      "id": "joao-falico",
+      "team": "OPC Team Phoenix",
+      "manufacturer": "Opel",
+      "car": "Opel Astra V8 Coupé 2001",
+      "points": 0,
+      "championshipPosition": 23,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "12º",
+      "summary": "El farolillo rojo oficial. Increíble pero cierto: Falico corrió 9 de las 10 carreras con un Opel Phoenix y terminó con 0 puntos. Un rendimiento indefendible que seguramente le cueste el asiento para la próxima temporada.",
+      "image": "assets/drivers/falico_2001.png"
+    },
+    {
+      "number": 9,
+      "name": "Matias Sena",
+      "id": "matias-sena",
+      "team": "Eschmann AMG-Mercedes",
+      "manufacturer": "Mercedes-Benz",
+      "car": "AMG-Mercedes CLK-DTM 2001",
+      "points": 9,
+      "championshipPosition": 13,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "7º",
+      "summary": "Presencia testimonial. Sumar solo 9 puntos cuando tu compañero de equipo (Zamora) gana dos carreras es una estadística demoledora. Sena nunca estuvo cómodo con el coche y pasó gran parte del año navegando en la intrascendencia.",
+      "image": "assets/drivers/sena_2001.jpg"
+    },
+    {
+      "number": 10,
+      "name": "Marco Zamora",
+      "id": "marco-zamora",
+      "team": "Eschmann AMG-Mercedes",
+      "manufacturer": "Mercedes-Benz",
+      "car": "AMG-Mercedes CLK-DTM 2001",
+      "points": 60,
+      "championshipPosition": 7,
+      "wins": 2,
+      "podiums": 2,
+      "bestResult": "1º",
+      "summary": "El matagigantes. Zamora firmó una temporada de ensueño para un equipo satélite. Sus victorias en Donington y Nürburgring (R7) fueron auténticos golpes de autoridad que dejaron en evidencia a varios pilotos oficiales. Con 60 puntos, demostró que el CLK en sus manos es un arma de destrucción masiva.",
+      "image": "assets/drivers/zamora_2001.jpg"
+    },
+    {
+      "number": 11,
+      "name": "Gabriel Fava",
+      "id": "gabriel-fava",
+      "team": "OPC Team Holzer",
+      "manufacturer": "Opel",
+      "car": "Opel Astra V8 Coupé 2001",
+      "points": 66,
+      "championshipPosition": 5,
+      "wins": 1,
+      "podiums": 3,
+      "bestResult": "1º",
+      "summary": "El rayo intermitente. Fue el mejor representante de Opel con 66 puntos. Tuvo un cierre de campeonato iluminado subiendo al podio consecutivamente en Nürburgring y el A1-Ring, y consiguiendo su primera victoria en Hockenheimring. Tres abandonos pesaron demasiado en su casillero.",
+      "image": "assets/drivers/fava_2001.jpg"
+    },
+    {
+      "number": 14,
+      "name": "Oscar Cardenas",
+      "id": "oscar-cardenas",
+      "team": "Original Teile AMG-Mercedes",
+      "manufacturer": "Mercedes-Benz",
+      "car": "AMG-Mercedes CLK-DTM 2000",
+      "points": 7,
+      "championshipPosition": 17,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "7º",
+      "summary": "Superviviente del fondo. Cardenas rascó 7 puntos basándose más en los abandonos ajenos que en ritmo propio. Su séptimo puesto en Sachsenring fue lo único rescatable de un año donde Mercedes no le dio material competitivo. ",
+      "image": "assets/drivers/oscardenas_2001.jpg"
+    },
+    {
+      "number": 15,
+      "name": "Xabier Sanchez",
+      "id": "xabier-sanchez",
+      "team": "Original Teile AMG-Mercedes",
+      "manufacturer": "Mercedes-Benz",
+      "car": "AMG-Mercedes CLK-DTM 2000",
+      "points": 3,
+      "championshipPosition": 19,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "8º",
+      "summary": "En las sombras. Sanchez pasó por el 2001 sin pena ni gloria. 3 puntos logrados en Donington son un botín paupérrimo para un piloto que lleva tiempo en la categoría y no termina de dar el salto de calidad.",
+      "image": "assets/drivers/sanchez_2001.jpg"
+    },
+    {
+      "number": 16,
+      "name": "Valerio Bertolotti",
+      "id": "valerio-bertolotti",
+      "team": "OPC Euroteam",
+      "manufacturer": "Opel",
+      "car": "Opel Astra V8 Coupé DTM 2000",
+      "points": 7,
+      "championshipPosition": 16,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "7º",
+      "summary": "La caída de un ídolo privado. Tras ser la revelación del 2000, Bertolotti sufrió el 'síndrome del segundo año'. Solo 7 puntos en un Euroteam que pareció haber perdido el rumbo técnico. Muy lejos de aquel piloto que ponía en aprietos a los oficiales.",
+      "image": "assets/drivers/bertolotti_2001.jpg"
+    },
+    {
+      "number": 17,
+      "name": "Fabian Vazquez",
+      "id": "fabian-vazquez",
+      "team": "OPC Euroteam",
+      "manufacturer": "Opel",
+      "car": "Opel Astra V8 Coupé DTM 2000",
+      "points": 3,
+      "championshipPosition": 20,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "9º",
+      "summary": "Migajas de gloria. Al igual que su compañero Bertolotti, Vazquez sufrió el declive del Euroteam. 3 puntos en toda la temporada son un castigo excesivo para un piloto que puso voluntad pero no tuvo coche.",
+      "image": "assets/drivers/vazquez_2001.jpg"
+    },
+    {
+      "number": 18,
+      "name": "Angel Valera",
+      "id": "angel-valera",
+      "team": "Team Abt Sportsline",
+      "manufacturer": "Audi",
+      "car": "Audi TT-R DTM 2001",
+      "points": 74,
+      "championshipPosition": 3,
+      "wins": 1,
+      "podiums": 3,
+      "bestResult": "1º",
+      "summary": "El orgullo de los cuatro aros. En un año donde Mercedes y Opel se llevaban los titulares, Valera puso al Audi TT-R en el mapa. Su victoria en el A1-Ring fue una lección de pilotaje. Con 74 puntos, salvó la cara de un equipo Abt que por momentos parecía perdido, consolidándose como el 'mejor del resto' detrás de las flechas de plata.",
+      "image": "assets/drivers/avalera_2001.jpg"
+    },
+    {
+      "number": 19,
+      "name": "Renato Gamboni",
+      "id": "renato-gamboni",
+      "team": "Team Abt Sportsline",
+      "manufacturer": "Audi",
+      "car": "Audi TT-R DTM 2001",
+      "points": 68,
+      "championshipPosition": 4,
+      "wins": 2,
+      "podiums": 3,
+      "bestResult": "1º",
+      "summary": "De menos a más. Gamboni sufrió la falta de fiabilidad del Audi perdiendo consigo muchos puntos en la primera mitad del campeonato. Sus victorias en Nürburgring y Zandvoort demostraron que, cuando el coche acompaña, es letal. Terminó con 68 puntos, dejando la sensación de que, sin los problemas iniciales, habría peleado el top 3.",
+      "image": "assets/drivers/gamboni_2001.jpg"
+    },
+    {
+      "number": 20,
+      "name": "Benjamin Meneses",
+      "id": "benjamin-meneses",
+      "team": "Mamerow Racing Team",
+      "manufacturer": "Opel",
+      "car": "Opel Astra V8 Coupé DTM 2000",
+      "points": 4,
+      "championshipPosition": 18,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "9º",
+      "summary": "Aprendizaje doloroso. Con el Opel del Mamerow Racing, Meneses solo pudo pescar 4 puntos en Oschersleben. El resto del año fue una batalla perdida contra la falta de fiabilidad y el ritmo de los equipos grandes.",
+      "image": "assets/drivers/meneses_2001.jpg"
+    },
+    {
+      "number": 22,
+      "name": "Javier Valera",
+      "id": "javier-valera",
+      "team": "Team Abt Sportsline Junior",
+      "manufacturer": "Audi",
+      "car": "Audi TT-R DTM 2001",
+      "points": 2,
+      "championshipPosition": 22,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "10º",
+      "summary": "Participó en las primeras siete rondas con resultados mediocres, logrando solo 2 puntos. Fue reemplazado por Guerrero, quien en tres carreras hizo mucho más que él en siete. Duro golpe a su carrera.",
+      "image": "assets/drivers/jvalera_2001.jpg"
+    },
+    {
+      "number": 22,
+      "name": "Mauricio Guerrero",
+      "id": "mauricio-guerrero",
+      "team": "Team Abt Sportsline Junior",
+      "manufacturer": "Audi",
+      "car": "Audi TT-R DTM 2001",
+      "points": 8,
+      "championshipPosition": 15,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "6º",
+      "summary": "El debutante eléctrico. Solo necesitó tres carreras para sumar 8 puntos y superar a pilotos que corrieron todo el año. Su sexto puesto en A1-Ring dejó a más de uno con la boca abierta. Ojo con Guerrero para el próximo año.",
+      "image": "assets/drivers/guerrero_2001.jpg"
+    },
+    {
+      "number": 23,
+      "name": "Sebastiano Elivar",
+      "id": "sebastiano-elivar",
+      "team": "Team Abt Sportsline Junior",
+      "manufacturer": "Audi",
+      "car": "Audi TT-R DTM 2001",
+      "points": 58,
+      "championshipPosition": 8,
+      "wins": 0,
+      "podiums": 2,
+      "bestResult": "3º",
+      "summary": "Consistencia pura. Es sorprendente ver a un piloto 'Junior' puntuar en 8 de las 10 carreras. Con 58 puntos, Elivar fue la sombra de sus compañeros de equipo senior, demostrando una madurez inusual. Si Audi busca un líder para el futuro, lo tiene sentado en este coche.",
+      "image": "assets/drivers/elivar_2001.jpg"
+    },
+    {
+      "number": 24,
+      "name": "Diego Fernandez",
+      "id": "diego-fernandez",
+      "team": "24h Service AMG-Mercedes",
+      "manufacturer": "Mercedes-Benz",
+      "car": "AMG-Mercedes CLK-DTM 2000",
+      "points": 12,
+      "championshipPosition": 15,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "5º",
+      "summary": "Superado por las circunstancias. En un coche con menos apoyo técnico, Fernandez hizo lo que pudo. Sus 15 puntos saben a poco para un piloto de su calibre, pero el 5º puesto en Donington demostró que aún tiene chispazos de aquel piloto aguerrido de antaño.",
+      "image": "assets/drivers/dfernandez_2001.jpg"
+    },
+    {
+      "number": 42,
+      "name": "Isaac Moreno",
+      "id": "isaac-moreno",
+      "team": "24h Service AMG-Mercedes",
+      "manufacturer": "Mercedes-Benz",
+      "car": "AMG-Mercedes CLK-DTM 2000",
+      "points": 8,
+      "championshipPosition": 14,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "6º",
+      "summary": "El nómada de la parrilla. Empezó en Mercedes (Service 24h) y terminó el año con un Opel del Team Phoenix. Logró 8 puntos en una temporada caótica donde el cambio de aires en la última ronda en Hockenheim no sirvió para maquillar un año muy flojo.",
+      "image": "assets/drivers/moreno_2001.jpg"
+    },
+    {
+      "number": 42,
+      "name": "Mick Fernandez",
+      "id": "mick-fernandez",
+      "team": "24h Service AMG-Mercedes",
+      "manufacturer": "Mercedes-Benz",
+      "car": "AMG-Mercedes CLK-DTM 2000",
+      "points": 0,
+      "championshipPosition": 24,
+      "wins": 0,
+      "podiums": 0,
+      "bestResult": "13º",
+      "summary": "Paso fugaz. Entró al final de la temporada para cubrir huecos. Sin tiempo para adaptarse y en un equipo modesto, su casillero quedó en 0, siendo su única misión terminar las carreras sin romper el coche.",
+      "image": "assets/drivers/mfernandez_2001.jpg"
+    }
+  ],
+  "teams": [
+    {
+      "id": "hwa-team",
+      "name": "Vodafone AMG-Mercedes",
+      "logo": "assets/teams/mercedes.svg",
+      "carImage": "assets/teams/2002/vodafone-amg-mercedes-car.webp",
+      "drivers": [
+        "federico-schuin",
+        "alejandro-aroca"
+      ]
+    },
+    {
+      "id": "abt-sportsline",
+      "name": "Team Abt Sportsline",
+      "logo": "assets/teams/audi.png",
+      "carImage": "assets/teams/2002/team-abt-sportsline-car.webp",
+      "drivers": [
+        "angel-valera",
+        "renato-gamboni"
+      ]
+    },
+    {
+      "id": "abt-sportsline",
+      "name": "Team Abt",
+      "logo": "assets/teams/audi.png",
+      "carImage": "assets/teams/2002/team-abt-car.webp",
+      "drivers": [
+        "angel-valera",
+        "renato-gamboni"
+      ]
+    },
+    {
+      "id": "hwa-team",
+      "name": "Warsteiner AMG-Mercedes",
+      "logo": "assets/teams/mercedes.svg",
+      "carImage": "assets/teams/2002/warsteiner-amg-mercedes-car.webp",
+      "drivers": [
+        "juan-manuel-robaina",
+        "agustin-martinez"
+      ]
+    },
+    {
+      "id": "opel-team-phoenix",
+      "name": "OPC Team Phoenix",
+      "logo": "assets/teams/opel.svg",
+      "carImage": "assets/teams/2002/opc-team-phoenix-car.webp",
+      "drivers": [
+        "daniel-barrientos",
+        "isaac-moreno"
+      ]
+    },
+    {
+      "id": "persson-motorsport",
+      "name": "Original-Teile AMG-Mercedes",
+      "logo": "assets/teams/mercedes.svg",
+      "carImage": "assets/teams/2002/original-teile-amg-mercedes-car.webp",
+      "drivers": [
+        "oscar-cardenas",
+        "antonio-montoya"
+      ]
+    },
+    {
+      "id": "opel-team-holzer",
+      "name": "OPC Team Holzer",
+      "logo": "assets/teams/opel.svg",
+      "carImage": "assets/teams/2002/opc-team-holzer-car.webp",
+      "drivers": [
+        "andrews-lozano",
+        "gabriel-fava"
+      ]
+    },
+    {
+      "id": "manthey-racing",
+      "name": "Oase/CEB AMG-Mercedes",
+      "logo": "assets/teams/mercedes.svg",
+      "carImage": "assets/teams/2002/oase-ceb-amg-mercedes-car.webp",
+      "drivers": [
+        "marco-zamora",
+        "martin-acuña"
+      ]
+    },
+    {
+      "id": "euroteam",
+      "name": "OPC Euroteam",
+      "logo": "assets/teams/opel.svg",
+      "carImage": "assets/teams/2002/opc-euroteam-car.webp",
+      "drivers": [
+        "fabian-vazquez",
+        "diego-fernandez"
+      ]
+    },
+    {
+      "id": "abt-sportsline-junior",
+      "name": "Team Abt Sportsline Junior",
+      "logo": "assets/teams/audi.png",
+      "carImage": "assets/teams/2002/team-abt-sportsline-junior-car.webp",
+      "drivers": [
+        "mauricio-guerrero"
+      ]
+    },
+    {
+      "id": "team-rosberg",
+      "name": "Service 24h AMG-Mercedes",
+      "logo": "assets/teams/mercedes.svg",
+      "carImage": "assets/teams/2002/service-24h-amg-mercedes-car.webp",
+      "drivers": [
+        "valerio-bertolotti",
+        "matias-sena"
+      ]
+    }
+  ]
+}
