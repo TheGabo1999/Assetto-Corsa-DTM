@@ -1,0 +1,157 @@
+{
+ "year": 2001,
+ "teams": [
+  {
+   "id": "d2-amg-mercedes",
+   "name": "D2 AMG-Mercedes",
+   "logo": "assets/teams/mercedes.svg",
+   "carImage": "assets/teams/2001/d2-amg-mercedes-car.webp",
+   "drivers": [
+    "federico-schuin",
+    "alejandro-aroca"
+   ]
+  },
+  {
+   "id": "opel-team-holzer",
+   "name": "OPC Team Holzer I",
+   "logo": "assets/teams/opel.svg",
+   "carImage": "assets/teams/2001/opc-team-holzer-car.webp",
+   "drivers": [
+    "cristian-fonsi",
+    "andrews-lozano"
+   ]
+  },
+  {
+   "id": "warsteiner-amg-mercedes",
+   "name": "Warsteiner AMG-Mercedes",
+   "logo": "assets/teams/mercedes.svg",
+   "carImage": "assets/teams/2001/warsteiner-amg-mercedes-car.webp",
+   "drivers": [
+    "juan-manuel-robaina",
+    "martin-acuña"
+   ]
+  },
+  {
+   "id": "opel-team-phoenix",
+   "name": "OPC Team Phoenix",
+   "logo": "assets/teams/opel.svg",
+   "carImage": "assets/teams/2001/opc-team-phoenix-car.webp",
+   "drivers": [
+    "daniel-barrientos",
+    "joao-falico"
+   ]
+  },
+  {
+   "id": "eschmann-amg-mercedes",
+   "name": "Eschmann AMG-Mercedes",
+   "logo": "assets/teams/mercedes.svg",
+   "carImage": "assets/teams/2001/eschmann-amg-mercedes-car.webp",
+   "drivers": [
+    "matias-sena",
+    "marco-zamora"
+   ]
+  },
+  {
+   "id": "opel-team-holzer",
+   "name": "OPC Team Holzer II",
+   "logo": "assets/teams/opel.svg",
+   "carImage": "assets/teams/2001/opc-team-holzer2-car.webp",
+   "drivers": [
+    "gabriel-fava"
+   ]
+  },
+  {
+   "id": "original-teile-amg-mercedes",
+   "name": "Original-Teile AMG-Mercedes",
+   "logo": "assets/teams/mercedes.svg",
+   "carImage": "assets/teams/2001/original-teile-amg-mercedes-car.webp",
+   "drivers": [
+    "oscar-cardenas",
+    "xabier-sanchez"
+   ]
+  },
+  {
+   "id": "euroteam",
+   "name": "OPC Euroteam",
+   "logo": "assets/teams/opel.svg",
+   "carImage": "assets/teams/2001/opc-euroteam-car.webp",
+   "drivers": [
+    "valerio-bertolotti",
+    "fabian-vazquez"
+   ]
+  },
+  {
+   "id": "abt-sportsline",
+   "name": "Team Abt Sportsline",
+   "logo": "assets/teams/audi.png",
+   "carImage": "assets/teams/2001/team-abt-sportsline-car.webp",
+   "drivers": [
+    "angel-valera",
+    "renato-gamboni"
+   ]
+  },
+  {
+   "id": "mamerow-racing-team",
+   "name": "Mamerow Racing Team",
+   "logo": "assets/teams/opel.svg",
+   "carImage": "assets/teams/2001/mamerow-racing-team-car.webp",
+   "drivers": [
+    "benjamin-meneses"
+   ]
+  },
+  {
+   "id": "abt-sportsline-junior",
+   "name": "Team Abt Sportsline Junior",
+   "logo": "assets/teams/audi.png",
+   "carImage": "assets/teams/2001/team-abt-sportsline-junior-car.webp",
+   "drivers": [
+    "javier-valera",
+    "sebastiano-elivar"
+   ]
+  },
+  {
+   "id": "service-24h-amg-mercedes",
+   "name": "Service 24h AMG-Mercedes",
+   "logo": "assets/teams/mercedes.svg",
+   "carImage": "assets/teams/2001/service-24h-amg-mercedes-car.webp",
+   "drivers": [
+    "diego-fernandez",
+    "isaac-moreno"
+   ]
+  }
+ ],
+ "title": "Temporada 2001 del DTM",
+ "intro": "La temporada 2001 del DTM fue la segunda del campeonato Deutsche Tourenwagen Masters desde la desaparición de la serie original en 1996. Se celebraron diez pruebas de 40 minutos cada una en cada fin de semana de competición.",
+ "paragraphs": [],
+ "regulations": {
+  "general": "El AMG-Mercedes CLK-DTM 2001 es una evolución agresiva del modelo anterior. Se ha trabajado exhaustivamente en la aerodinámica del frontal y en la refrigeración de los frenos, buscando solucionar los problemas de consistencia que sufrió Federico Schuin en la segunda mitad del 2000. La marca de la estrella mantiene su columna vertebral, pero con una apuesta clara por la juventud y la competencia interna. Federico Schuin y Alejandro Aroca (que llega desde Opel tras un año con destellos) forman el equipo 'Dream Team' en D2 AMG. Además, han reforzado sus equipos satélites como Eschmann y Original-Teile con pilotos experimentados para saturar la zona de puntos y jugar la baza táctica contra sus rivales. Mercedes llega como el claro favorito. Tienen más coches en parrilla, el coche más equilibrado y han 'robado' talento clave a su competencia directa.",
+  "technical": "El Opel Astra V8 Coupé 2001 presenta una batalla más ancha y un centro de gravedad rebajado. Los ingenieros de Rüsselsheim se han centrado en la entrega de potencia del motor V8 para intentar igualar la velocidad punta de los Mercedes en las largas rectas de circuitos como Hockenheim o Lausitzring. El OPC Team Holzer sigue siendo el estandarte, manteniendo al campeón Cristian Fonsi y a Andrews Lozano, pero la baja de Alejandro Aroca ha dejado un hueco difícil de llenar. Han ascendido a Gabriel Fava a un rol más protagonista y confían en que el Team Phoenix con Daniel Barrientos y Joao Falico de un paso adelante para apoyar a los líderes. Destaca también la continuidad de Valerio Bertolotti en el Euroteam, el 'caballo negro' que sorprendió a todos el año pasado. Hay dudas sobre si el Astra ha evolucionado lo suficiente. La marca depende excesivamente de que Fonsi mantenga su estado de gracia, ya que la profundidad de su banquillo parece algo inferior a la de Mercedes este año.",
+  "sporting": "El Audi TT-R DTM 2001 es, visualmente, el coche más radical de la parrilla. Al ser un concepto de carrocería más compacto, Audi ha optimizado el reparto de pesos. Han abandonado el conservadurismo del año pasado por una configuración mucho más agresiva que debería favorecerles en circuitos revirados como Donington Park o el A1-Ring. El Team Abt Sportsline ha hecho una limpieza profunda y una apuesta por la renovación. La llegada de Angel Valera y Renato Gamboni al equipo principal es una declaración de intenciones: quieren ganar ya. Además, la creación del Abt Sportsline Junior con jóvenes como Sebastiano Elivar y Javier Valera asegura datos constantes para el desarrollo del coche, algo de lo que carecieron el año pasado al tener menos unidades en pista. Audi es la gran incógnita. Si el TT-R ha solucionado sus problemas de fiabilidad y tracción, podrían ser los jueces del campeonato y arrebatarle victorias a los dos gigantes."
+ },
+ "driverSummaries": {
+  "cristian-fonsi": "Campeón destronado. El 2001 fue una pesadilla para Fonsi. Pasar de ser el rey absoluto en el 2000 a un noveno puesto con apenas 41 puntos es un golpe durísimo a su prestigio. Nunca encontró el ritmo del nuevo Opel Astra y se vio superado por su compañero Fava. Una temporada para el olvido.",
+  "andrews-lozano": "Flashes de talento, mar de dudas. Lozano tuvo un año gris. Sus podios en Lausitzring y A1-Ring fueron un espejismo en medio de abandonos y carreras dificiles. Acabó con 36 puntos siendo superado por ambos de sus compañeros.",
+  "federico-schuin": "El nuevo monarca. Tras quedarse a las puertas de la gloria en el año 2000, Schuin regresó con una sed de victoria insaciable. Su temporada fue un ejercicio de madurez; no solo fue rápido, sino inteligente. Con 126 puntos y victorias clave en Sachsenring y Donington, supo cuándo atacar y cuándo conservar. Se quitó la espina del año pasado y demostró que es uno de los pilotos más completos del DTM.",
+  "alejandro-aroca": "Lo de Aroca fue heroico y trágico a la vez. Perder el título por solo 3 puntos ante su compañero de equipo es un trago amargo. Fue el que mas veces subió al podio (6), pero esa regularidad no fue suficiente para contrarrestar la velocidad de Schuin. 2002 promete ser el año para él.",
+  "juan-manuel-robaina": "El obrero del asfalto. Robaina es el piloto que todo jefe de equipo quiere: no hace ruido, pero siempre está. Sumó 64 puntos sin ganar una sola carrera, basando su éxito en podios y puestos de vanguardia. Fue la pieza clave para que Mercedes dominara el campeonato de marcas, aunque le faltó ese 'instinto asesino' para subir al escalón más alto.",
+  "martin-acuña": "Un paso atrás. Tras su gran año 2000 donde incluso ganó una carrera, Acuña se desinfló en 2001. Con solo 25 puntos, estuvo lejos de la pelea por los podios. Mercedes esperaba mucho más de él, y su temporada se resume en una lucha constante por arañar puntos en la zona media.",
+  "daniel-barrientos": "Decepción total. Barrientos fue una sombra de lo que se esperaba. Con un Opel oficial del Team Phoenix, solo pudo sumar 3 puntos al final del campeonato. Una de las mayores decepciones del año considerando el potencial de su montura.",
+  "joao-falico": "El farolillo rojo oficial. Increíble pero cierto: Falico corrió 9 de las 10 carreras con un Opel Phoenix y terminó con 0 puntos. Un rendimiento indefendible que seguramente le cueste el asiento para la próxima temporada.",
+  "matias-sena": "Presencia testimonial. Sumar solo 9 puntos cuando tu compañero de equipo (Zamora) gana dos carreras es una estadística demoledora. Sena nunca estuvo cómodo con el coche y pasó gran parte del año navegando en la intrascendencia.",
+  "marco-zamora": "El matagigantes. Zamora firmó una temporada de ensueño para un equipo satélite. Sus victorias en Donington y Nürburgring (R7) fueron auténticos golpes de autoridad que dejaron en evidencia a varios pilotos oficiales. Con 60 puntos, demostró que el CLK en sus manos es un arma de destrucción masiva.",
+  "gabriel-fava": "El rayo intermitente. Fue el mejor representante de Opel con 66 puntos. Tuvo un cierre de campeonato iluminado subiendo al podio consecutivamente en Nürburgring y el A1-Ring, y consiguiendo su primera victoria en Hockenheimring. Tres abandonos pesaron demasiado en su casillero.",
+  "oscar-cardenas": "Superviviente del fondo. Cardenas rascó 7 puntos basándose más en los abandonos ajenos que en ritmo propio. Su séptimo puesto en Sachsenring fue lo único rescatable de un año donde Mercedes no le dio material competitivo. ",
+  "xabier-sanchez": "En las sombras. Sanchez pasó por el 2001 sin pena ni gloria. 3 puntos logrados en Donington son un botín paupérrimo para un piloto que lleva tiempo en la categoría y no termina de dar el salto de calidad.",
+  "valerio-bertolotti": "La caída de un ídolo privado. Tras ser la revelación del 2000, Bertolotti sufrió el 'síndrome del segundo año'. Solo 7 puntos en un Euroteam que pareció haber perdido el rumbo técnico. Muy lejos de aquel piloto que ponía en aprietos a los oficiales.",
+  "fabian-vazquez": "Migajas de gloria. Al igual que su compañero Bertolotti, Vazquez sufrió el declive del Euroteam. 3 puntos en toda la temporada son un castigo excesivo para un piloto que puso voluntad pero no tuvo coche.",
+  "angel-valera": "El orgullo de los cuatro aros. En un año donde Mercedes y Opel se llevaban los titulares, Valera puso al Audi TT-R en el mapa. Su victoria en el A1-Ring fue una lección de pilotaje. Con 74 puntos, salvó la cara de un equipo Abt que por momentos parecía perdido, consolidándose como el 'mejor del resto' detrás de las flechas de plata.",
+  "renato-gamboni": "De menos a más. Gamboni sufrió la falta de fiabilidad del Audi perdiendo consigo muchos puntos en la primera mitad del campeonato. Sus victorias en Nürburgring y Zandvoort demostraron que, cuando el coche acompaña, es letal. Terminó con 68 puntos, dejando la sensación de que, sin los problemas iniciales, habría peleado el top 3.",
+  "benjamin-meneses": "Aprendizaje doloroso. Con el Opel del Mamerow Racing, Meneses solo pudo pescar 4 puntos en Oschersleben. El resto del año fue una batalla perdida contra la falta de fiabilidad y el ritmo de los equipos grandes.",
+  "javier-valera": "Participó en las primeras siete rondas con resultados mediocres, logrando solo 2 puntos. Fue reemplazado por Guerrero, quien en tres carreras hizo mucho más que él en siete. Duro golpe a su carrera.",
+  "mauricio-guerrero": "El debutante eléctrico. Solo necesitó tres carreras para sumar 8 puntos y superar a pilotos que corrieron todo el año. Su sexto puesto en A1-Ring dejó a más de uno con la boca abierta. Ojo con Guerrero para el próximo año.",
+  "sebastiano-elivar": "Consistencia pura. Es sorprendente ver a un piloto 'Junior' puntuar en 8 de las 10 carreras. Con 58 puntos, Elivar fue la sombra de sus compañeros de equipo senior, demostrando una madurez inusual. Si Audi busca un líder para el futuro, lo tiene sentado en este coche.",
+  "diego-fernandez": "Superado por las circunstancias. En un coche con menos apoyo técnico, Fernandez hizo lo que pudo. Sus 15 puntos saben a poco para un piloto de su calibre, pero el 5º puesto en Donington demostró que aún tiene chispazos de aquel piloto aguerrido de antaño.",
+  "isaac-moreno": "El nómada de la parrilla. Empezó en Mercedes (Service 24h) y terminó el año con un Opel del Team Phoenix. Logró 8 puntos en una temporada caótica donde el cambio de aires en la última ronda en Hockenheim no sirvió para maquillar un año muy flojo.",
+  "mick-fernandez": "Paso fugaz. Entró al final de la temporada para cubrir huecos. Sin tiempo para adaptarse y en un equipo modesto, su casillero quedó en 0, siendo su única misión terminar las carreras sin romper el coche."
+ }
+}

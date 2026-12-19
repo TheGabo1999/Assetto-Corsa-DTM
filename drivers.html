@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pilotos · Neo-FISA DTM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <section class="band head">
+    <div class="wrap">
+      <h1>Pilotos</h1>
+      <div class="tools">
+        <input type="search" id="q" placeholder="Buscar piloto" aria-label="Buscar piloto">
+        <select id="sort" aria-label="Ordenar">
+          <option value="name">Por nombre</option>
+          <option value="titles">Por títulos</option>
+          <option value="wins">Por victorias</option>
+          <option value="points">Por puntos</option>
+          <option value="debut">Por debut</option>
+        </select>
+      </div>
+    </div>
+  </section>
+  <main class="band" style="padding-top:0"><div class="wrap dgrid" id="grid"></div></main>
+  <script src="js/comun.js"></script>
+  <script src="js/pilotos.js"></script>
+</body>
+</html>

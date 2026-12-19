@@ -25,15 +25,17 @@ document.addEventListener("DOMContentLoaded", async () => {
 
 async function loadDrivers() {
   try {
-    // Verifica que esta ruta coincida con tu carpeta real
-    const res = await fetch("data/drivers.json"); // O "data/drivers.json"
-    const data = await res.json();
-    
-    // Asignamos el array interno a la variable global
-    drivers = data.drivers;
-    
+    // Los números salen de las tablas de resultados (data/seasons) y las poles y
+    // vueltas rápidas de data/drivers.json. Ver js/comun.js.
+    const db = await DTM.load();
+    drivers = Object.keys(db.drivers).map(id => ({
+      id,
+      name: db.name(id),
+      helmet: DTM.helmet(id),
+      career: DTM.career(db, id)
+    }));
   } catch (e) {
-    console.error("Error al cargar JSON:", e);
+    console.error("Error al cargar los datos:", e);
     statsContent.innerHTML = "<p>Error cargando estadísticas. Revisa la consola.</p>";
   }
 }
@@ -143,10 +145,9 @@ function statItem(driver, index, value) {
     <div class="stat-item ${rankClass}"
       onclick="openDriver('${driver.id}')"
       >
-      <img 
+      <img class="h"
         src="${driver.helmet}" 
         alt="${driver.name}"
-        onerror="this.src='assets/helmets/placeholder.png'"
       >
       <span class="driver-name">${driver.name}</span>
       <span 
@@ -182,6 +183,5 @@ function animateCount(el, duration = 700) {
 }
 
 function openDriver(id) {
-  // Asegúrate de tener este archivo creado o cambiar la URL
-  window.location.href = `pilot.html?id=${id}`;
+  window.location.href = `pilot.html?id=${encodeURIComponent(id)}`;
 }
