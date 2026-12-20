@@ -1,53 +1,23 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Neo-FISA DTM | Archivo Oficial</title>
-  <link rel="stylesheet" href="css/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neo-FISA DTM · Archivo histórico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
-
-  <!-- HEADER -->
-  <header class="header">
-    <div class="container">
-      <h1 class="logo">Neo-FISA DTM</h1>
-      <nav class="nav">
-        <a href="index.html" class="active">Home</a>
-        <a href="seasons.html">Temporadas</a>
-        <a href="#">Historia</a>
-        <a href="stats.html">Estadísticas</a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- HERO -->
-  <section class="hero hero-stats fade-in">
-    <div class="container">
-      <h2>Archivo Histórico Oficial</h2>
-      <p>Temporadas 2000 – 2020</p>
+  <section class="hero band">
+    <div class="wrap">
+      <h1>Archivo histórico Neo-FISA DTM</h1>
+      <p>Temporadas 2000 a 2020, carrera por carrera.</p>
+      <div class="btns"><a class="btn" href="results.html">Ver resultados</a><a class="btn sec" href="seasons.html">Temporadas</a></div>
     </div>
   </section>
-
-  <!-- SELECTOR DE TEMPORADAS -->
-  <section class="season-selector">
-    <div class="container" id="seasonSelector"></div>
-        <div class="season-buttons" id="seasonButtons"></div>
-    </div>
-  </section>
-
-  <!-- CONTENIDO PRINCIPAL -->
-  <main class="content" id="mainContent">
-    <p class="placeholder">Seleccioná una temporada para comenzar</p>
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <p>Neo-FISA DTM © Archivo histórico</p>
-    </div>
-  </footer>
-
-  <script src="js/app.js"></script>
+  <main id="main"></main>
+  <script src="js/comun.js"></script>
+  <script src="js/inicio.js"></script>
 </body>
 </html>

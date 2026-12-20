@@ -1,0 +1,154 @@
+/* Estadísticas: mismo diseño que la versión anterior. */
+.stats-container {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+  align-items: start;
+}
+
+.stat-section {
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+  border-radius: 16px;
+  padding: 24px 28px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.stat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.stat-header h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.expand-btn {
+  background: none;
+  border: 1px solid #f5c400;
+  color: #f5c400;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: 0.2s;
+}
+
+.expand-btn:hover {
+  background: #f5c400;
+  color: #000;
+}
+
+.stat-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stat-item {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.03);
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.stat-item:hover {
+  background: rgba(255,255,255,0.06);
+}
+
+.stat-item img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.driver-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.stat-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #f5c400;
+}
+
+.stat-item.top-1 {
+  border-left: 4px solid gold;
+  background: rgba(255,215,0,0.08);
+}
+
+.stat-item.top-1:hover {
+  background: rgba(255, 217, 0, 0.16);
+}
+
+.stat-item.top-2 {
+  border-left: 4px solid silver;
+  background: rgba(192,192,192,0.08);
+}
+
+.stat-item.top-2:hover {
+  background: rgba(192,192,192,0.16);
+}
+
+.stat-item.top-3 {
+  border-left: 4px solid #cd7f32;
+  background: rgba(205,127,50,0.08);
+}
+
+.stat-item.top-3:hover {
+  border-left: 4px solid #cd7f32;
+  background: rgba(205,127,50,0.16);
+}
+
+.stat-item.top-1 .stat-value {
+  font-size: 1.6rem;
+}
+
+.stat-list {
+  transition: all 0.3s ease;
+}
+
+.stat-item.top-1 .stat-value,
+.stat-item.top-2 .stat-value,
+.stat-item.top-3 .stat-value {
+  animation: pop 0.4s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.85); }
+  100% { transform: scale(1); }
+}
+
+.fade-in {
+  animation: fadeUp 0.6s ease both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* Agregado: en pantallas chicas las tres columnas pasan a una o dos */
+@media (max-width: 1100px) { .stats-container { grid-template-columns: repeat(2, 1fr); gap: 32px; } }
+@media (max-width: 720px) { .stats-container { grid-template-columns: 1fr; padding: 0 16px; margin: 32px auto; } }

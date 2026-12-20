@@ -1,621 +1,659 @@
 {
-  "year": 2000,
-  "title": "Temporada 2000 del DTM",
-  "manufacturers": ["Mercedes-Benz", "Opel", "Audi"],
-
-  "intro": "El renacimiento del Deutsche Tourenwagen Masters (DTM) en este año 2000 nos ha dejado una temporada para el recuerdo. Tras 10 apasionantes rondas recorriendo los circuitos más exigentes de Europa, el argentino Federico Schuin se ha coronado como el monarca indiscutido, liderando una aplastante campaña de la escudería D2 AMG Mercedes.",
-
-  "preseason": "Desde que los motores rugieron por primera vez en el Hockenheimring, el equipo D2 AMG Mercedes impuso sus condiciones con un Schuin intratable, quien firmó dos contundentes victorias consecutivas en las primeras fechas, escoltado de cerca por su compañero de equipo, Renato Gamboni. Aunque el colombiano Oscar Cárdenas logró quebrar momentáneamente ese monopolio de la estructura D2 con un valioso triunfo en el A1-Ring a bordo de su Original-Teile AMG Mercedes, Gamboni respondió al desafío encadenando dos victorias seguidas en Sachsenring y Nürburgring, manteniendo viva una tensa y emocionante lucha interna por el campeonato.",
-
-  "preseason2": "Sin embargo, el punto de inflexión del año llegó en el asfalto del Lausitzring. Una crucial victoria de Schuin, combinada con el primer retiro de la temporada para Gamboni, comenzó a inclinar la balanza definitivamente a favor del monarca argentino. A partir de allí, a medida que la temporada entraba en su último tercio, el certamen nos regaló una fascinante variedad de ganadores que demostró la competitividad latente en la parrilla. Cristian Fonsi izó la bandera de Opel al llevarse una magistral victoria en la segunda cita de Oschersleben, consolidándose como el piloto más constante de la marca a lo largo del año, mientras que Cárdenas volvía a golpear con autoridad sumando su segundo triunfo en las veloces curvas de Donington.",
-
-  "preseason3": "Pero si hubo un relato que cautivó a los aficionados en el cierre del calendario, fue la épica resurrección de Fabián Vásquez y su Abt-Audi TT-R. Tras una primera mitad de año plagada de pesadillas, frustraciones y abandonos, el piloto colombiano encontró un ritmo demoledor en las últimas tres rondas: subió al podio en Gran Bretaña, conquistó una victoria histórica y sorpresiva para la marca de los cuatro aros en el segundo paso por Nürburgring, y volvió al podio en la gran final. A pesar de esta feroz rebelión de sus rivales en el epílogo del torneo, Federico Schuin no dejó lugar a las dudas ni a los milagros. Exhibiendo una aplastante regularidad que se tradujo en ocho podios en diez carreras, el flamante campeón bajó el telón del año de la misma forma en que lo empezó: ganando con autoridad en Hockenheim. Con 143 puntos, Schuin se consagró como el rey indiscutido del 2000, liderando un imponente 1-2-3 de Mercedes-Benz en la clasificación general y dejando la vara altísima de cara a la próxima temporada.",
-
-  "championship": {
-    "winner": "Cristian Fonsi",
-    "points": 130,
-    "team": "Opel Team Holzer",
-    "car": "Opel Astra V8 Coupé DTM 2000"
+ "year": 2000,
+ "rounds": [
+  {
+   "code": "HOC",
+   "country": "DE"
   },
-
-  "standings": {
-    "rounds": [
-  { "code": "HOC", "country": "DE" },
-  { "code": "OSC", "country": "DE" },
-  { "code": "A1R", "country": "AT" },
-  { "code": "SAC", "country": "DE" },
-  { "code": "NUR", "country": "DE" },
-  { "code": "LAU", "country": "DE" },
-  { "code": "OSC", "country": "DE" },
-  { "code": "DON", "country": "GB" },
-  { "code": "NUR", "country": "DE" },
-  { "code": "HOC", "country": "DE" }
-  ],
-    "drivers": [
-      {
-        "pos": 1,
-        "name": "Federico Schuin",
-        "country": "AR",
-        "results": [1, 1, 6, 2, 2, 1, 11, 3, 2, 1],
-        "points": 143
-      },
-      {
-        "pos": 2,
-        "name": "Renato Gamboni",
-        "country": "AR",
-        "results": [2, 2, 4, 1, 1, "Ret", 2, "Ret", 3, 6],
-        "points": 113
-      },
-      {
-        "pos": 3,
-        "name": "Oscar Cardenas",
-        "country": "CO",
-        "results": [7, 7, 1, 4, 10, 2, 6, 1, 15, 4],
-        "points": 90
-      },
-      {
-        "pos": 4,
-        "name": "Cristian Fonsi",
-        "country": "AR",
-        "results": [3, 5, 7, 3, 4, 16, 1, 6, "Ret", 3],
-        "points": 84
-      },
-      {
-        "pos": 5,
-        "name": "Alejandro Aroca",
-        "country": "ES",
-        "results": ["Ret", 3, 2, 6, 3, 5, 13, 5, "Ret", "Ret"],
-        "points": 61
-      },
-      {
-        "pos": 6,
-        "name": "Gabriel Fava",
-        "country": "AR",
-        "results": [6, 4, "Ret", 5, 16, 4, 4, 7, 5, "Ret"],
-        "points": 56
-      },
-      {
-        "pos": 7,
-        "name": "Fabian Vazquez",
-        "country": "CO",
-        "results": ["Ret", 16, 13, 9, "Ret", "Ret", "Ret", 2, 1, 2],
-        "points": 52
-      },
-      {
-        "pos": 8,
-        "name": "Diego Fernandez",
-        "country": "ES",
-        "results": [4, 6, 3, "Ret", 6, 7, 5, 10, 14, 16],
-        "points": 47
-      },
-      {
-        "pos": 9,
-        "name": "Andrews Lozano",
-        "country": "CO",
-        "results": [8, "Ret", 5, 7, 7, 17, 3, 8, 4, 13],
-        "points": 44
-      },
-      {
-        "pos": 10,
-        "name": "Juan Manuel Robaina",
-        "country": "UY",
-        "results": ["Ret", 8, 10, "Ret", 5, 3, 8, 13, "Ret", 15],
-        "points": 27
-      },
-      {
-        "pos": 11,
-        "name": "Marco Zamora",
-        "country": "VE",
-        "results": ["Ret", 10, "Ret", "Ret", 9, 15, 9, 4, 6, 9],
-        "points": 23
-      },
-      {
-        "pos": 12,
-        "name": "Daniel Barrientos",
-        "country": "CO",
-        "results": [5, 14, 9, 16, 18, 18, 7, "Ret", 8, 7],
-        "points": 21
-      },
-      {
-        "pos": 13,
-        "name": "Isaac Moreno",
-        "country": "EC",
-        "results": [13, "Ret", 14, 14, 13, 9, "Ret", "Ret", 11, 5],
-        "points": 10
-      },
-      {
-        "pos": 14,
-        "name": "Martin Acuña",
-        "country": "AR",
-        "results": [10, 12, 8, "Ret", 17, 6, 15, "Ret", "Ret", 17],
-        "points": 10
-      },
-      {
-        "pos": 15,
-        "name": "Matias Sena",
-        "country": "UY",
-        "results": [11, 17, 15, 11, 14, 10, 10, 16, 9, 8],
-        "points": 7
-      },
-      {
-        "pos": 16,
-        "name": "Angel Valera",
-        "country": "ES",
-        "results": ["Ret", 13, 12, 8, 12, 14, "Ret", 9, 13, 10],
-        "points": 6
-      },
-      {
-        "pos": 17,
-        "name": "Valerio Bertolotti",
-        "country": "IT",
-        "results": [14, 9, 11, 12, "Ret", 8, 16, 12, 16, 18],
-        "points": 5
-      },
-      {
-        "pos": 18,
-        "name": "Javier Valera",
-        "country": "ES",
-        "results": ["", 18, "", "", "", "", "", 15, 7, 12],
-        "points": 4
-      },
-      {
-        "pos": 19,
-        "name": "Joao Falico",
-        "country": "BR",
-        "results": [12, 11, 17, 10, 8, 11, 14, 11, "Ret", 14],
-        "points": 4
-      },
-      {
-        "pos": 20,
-        "name": "Ronal Arevalo",
-        "country": "CO",
-        "results": [9, 15, 16, 13, 11, 12, 12, 14, 10, 11],
-        "points": 3
-      },
-      {
-        "pos": 21,
-        "name": "Xabier Sanchez",
-        "country": "ES",
-        "results": [15, "", 19, 15, 15, 13, 17, "Ret", 12, "Ret"],
-        "points": 0
-      }
-    ]
+  {
+   "code": "OSC",
+   "country": "DE"
   },
-
-  "drivers": [
-    {
-      "number": 1,
-      "name": "Federico Schuin",
-      "id": "federico-schuin",
-      "team": "D2 AMG-Mercedes",
-      "manufacturer": "Mercedes-Benz",
-      "car": "AMG-Mercedes CLK-DTM 2000",
-      "points": 143,
-      "championshipPosition": 1,
-      "wins": 4,
-      "podiums": 8,
-      "bestResult": "1º",
-      "summary": "El indiscutible rey de la temporada. Cuatro victorias inapelables (el doblete inicial Hockenheim-Oschersleben, Lausitzring y el broche de oro en la final) demuestran que Schuin y su CLK-DTM fueron una extensión perfecta el uno del otro. Solo tuvo un tropiezo serio (11º en la segunda cita de Oschersleben), pero su capacidad para no bajarse casi nunca del podio lo convierte en un campeón de época.",
-      "image": "assets/drivers/schuin_2000.jpg"
-    },
-    {
-      "number": 2,
-      "name": "Renato Gamboni",
-      "id": "renato-gamboni",
-      "team": "D2 AMG-Mercedes",
-      "manufacturer": "Mercedes-Benz",
-      "car": "AMG-Mercedes CLK-DTM 2000",
-      "points": 113,
-      "championshipPosition": 2,
-      "wins": 2,
-      "podiums": 6,
-      "bestResult": "1º",
-      "summary": "Un subcampeón de quilates. Fue el único capaz de sostenerle la mirada a Schuin en la primera mitad de año gracias a sus victorias consecutivas en Sachsenring y el Nürburgring. Lamentablemente, dos abandonos cruciales en Lausitzring y Donington echaron por tierra sus aspiraciones al título, pero su velocidad pura está fuera de toda duda.",
-      "image": "assets/drivers/gamboni_2000.jpg"
-    },
-    {
-      "number": 3,
-      "name": "Cristian Fonsi",
-      "id": "cristian-fonsi",
-      "team": "Opel Team Holzer",
-      "manufacturer": "Opel",
-      "car": "Opel Astra V8 Coupé DTM 2000",
-      "points": 84,
-      "championshipPosition": 5,
-      "wins": 1,
-      "podiums": 4,
-      "bestResult": "1º",
-      "summary": "El orgullo del rayo. Fonsi se cargó a Opel a los hombros firmando una temporada espectacular. Su victoria en la segunda visita a Oschersleben rompió la hegemonía de Mercedes y, con cuatro podios adicionales, demostró una regularidad envidiable para ser el 'mejor del resto'.",
-      "image": "assets/drivers/fonsi_2000.webp"
-    },
-    {
-      "number": 4,
-      "name": "Andrews Lozano",
-      "id": "andrews-lozano",
-      "team": "Opel Team Holzer",
-      "manufacturer": "Opel",
-      "car": "Opel Astra V8 Coupé DTM 2000",
-      "points": 44,
-      "championshipPosition": 9,
-      "wins": 0,
-      "podiums": 1,
-      "bestResult": "3º",
-      "summary": "Cumplidor en la sombra. Lozano tuvo un año intermitente pero con destellos de enorme calidad. Su punto álgido llegó con un brillante tercer puesto en la séptima ronda (Oschersleben). Perder los puntos en las citas clave le impidió quedar más arriba en la tabla. ",
-      "image": "assets/drivers/lozano_2000.jpg"
-    },
-    {
-      "number": 5,
-      "name": "Juan Manuel Robaina",
-      "id": "juan-manuel-robaina",
-      "team": "Warsteiner AMG-Mercedes",
-      "manufacturer": "Mercedes-Benz",
-      "car": "AMG-Mercedes CLK-DTM 2000",
-      "points": 27,
-      "championshipPosition": 10,
-      "wins": 0,
-      "podiums": 1,
-      "bestResult": "3º",
-      "summary": "Pundonor y velocidad intermitente. Temporada dura para Robaina, plagada de abandonos. Sin embargo, en el Lausitzring nos regaló una de las defensas más férreas del año para subirse al tercer escalón del podio, salvando el honor de su coche número 5. ",
-      "image": "assets/drivers/robaina_2000.jpg"
-    },
-    {
-      "number": 6,
-      "name": "Diego Fernandez",
-      "id": "diego-fernandez",
-      "team": "Warsteiner AMG-Mercedes",
-      "manufacturer": "Mercedes-Benz",
-      "car": "AMG-Mercedes CLK-DTM 2000",
-      "points": 47,
-      "championshipPosition": 8,
-      "wins": 0,
-      "podiums": 1,
-      "bestResult": "3º",
-      "summary": "Arranque prometedor, cierre gris. Fernández ilusionó a la estructura Warsteiner con un gran tercer puesto en el A1-Ring y presencias constantes en el top 6. No obstante, las últimas tres citas del año se le atragantaron por completo, cayendo fuera de los puntos.",
-      "image": "assets/drivers/dfernandez_2000.jpg"
-    },
-    {
-      "number": 7,
-      "name": "Daniel Barrientos",
-      "id": "daniel-barrientos",
-      "team": "Opel Team Phoenix",
-      "manufacturer": "Opel",
-      "car": "Opel Astra V8 Coupé DTM 2000",
-      "points": 21,
-      "championshipPosition": 12,
-      "wins": 0,
-      "podiums": 0,
-      "bestResult": "5º",
-      "summary": "Un arranque fantástico con un 5º puesto en Hockenheim hacía presagiar un gran año para Phoenix, pero el coche perdió competitividad rápidamente. Barrientos tuvo que tirar de manos para rascar puntos en el cierre del calendario (8º y 7º).",
-      "image": "assets/drivers/barrientos_2000.jpg"
-    },
-    {
-      "number": 8,
-      "name": "Isaac Moreno",
-      "id": "isaac-moreno",
-      "team": "Opel Team Phoenix",
-      "manufacturer": "Opel",
-      "car": "Opel Astra V8 Coupé DTM 2000",
-      "points": 10,
-      "championshipPosition": 13,
-      "wins": 0,
-      "podiums": 0,
-      "bestResult": "5º",
-      "summary": "Un año plagado de frustraciones y abandonos para Moreno. No obstante, la persistencia tuvo premio: en la última carrera en Hockenheim se desquitó con un fantástico 5º puesto que maquilla su posición final en la tabla. ",
-      "image": "assets/drivers/moreno_2000.jpg"
-    },
-    {
-      "number": 9,
-      "name": "Angel Valera",
-      "id": "angel-valera",
-      "team": "Abt Sportsline",
-      "manufacturer": "Audi",
-      "car": "Abt-Audi TT-R 2000",
-      "points": 6,
-      "championshipPosition": 16,
-      "wins": 0,
-      "podiums": 0,
-      "bestResult": "8º",
-      "summary": "En una línea muy similar a la de sus compañeros, batalló contra los problemas de juventud del coche. Su mejor alegría llegó en el Sachsenring con un trabajado 8º puesto.",
-      "image": "assets/drivers/avalera_2000.jpg"
-    },
-    {
-      "number": 10,
-      "name": "Matias Sena",
-      "id": "matias-sena",
-      "team": "Abt Sportsline",
-      "manufacturer": "Audi",
-      "car": "Abt-Audi TT-R 2000",
-      "points": 7,
-      "championshipPosition": 15,
-      "wins": 0,
-      "podiums": 0,
-      "bestResult": "8º",
-      "summary": "El reflejo del desarrollo de Audi. Sena sufrió horrores al principio de la temporada, pero su constancia le permitió pescar puntos en las últimas cuatro carreras de forma consecutiva (10º, 10º, 9º y 8º). Una base sólida para el futuro.",
-      "image": "assets/drivers/sena_2000.avif"
-    },
-    {
-      "number": 11,
-      "name": "Gabriel Fava",
-      "id": "gabriel-fava",
-      "team": "Opel Team Holzer",
-      "manufacturer": "Opel",
-      "car": "Opel Astra V8 Coupé DTM 2000",
-      "points": 56,
-      "championshipPosition": 6,
-      "wins": 0,
-      "podiums": 0,
-      "bestResult": "4º",
-      "summary": "El trabajador silencioso. Fava es el claro ejemplo de que la consistencia otorga dividendos. Sin llegar a subirse al podio en todo el año, encadenó actuaciones sólidas en el top 5 (cuarto en Oschersleben, Lausitzring y la segunda cita de Oschersleben). Lástima su abandono en la última carrera.",
-      "image": "assets/drivers/fava_2000.jpg"
-    },
-    {
-      "number": 12,
-      "name": "Martin Acuña",
-      "id": "martin-acuña",
-      "team": "Opel Team Irmscher",
-      "manufacturer": "Opel",
-      "car": "Opel Astra V8 Coupé DTM 2000",
-      "points": 10,
-      "championshipPosition": 14,
-      "wins": 0,
-      "podiums": 0,
-      "bestResult": "6º",
-      "summary": "Remando en un equipo con menos recursos, Acuña maximizó lo que tenía. Su octavo puesto en el A1-Ring y, sobre todo, su sexto lugar en Lausitzring son auténticas victorias morales para la estructura Irmscher.",
-      "image": "assets/drivers/acuña_2000.jpg"
-    },
-    {
-      "number": 16,
-      "name": "Valerio Bertolotti",
-      "id": "valerio-bertolotti",
-      "team": "Euroteam",
-      "manufacturer": "Opel",
-      "car": "Opel Astra V8 Coupé DTM 2000",
-      "points": 5,
-      "championshipPosition": 17,
-      "wins": 0,
-      "podiums": 0,
-      "bestResult": "8º",
-      "summary": "El único bastión de Euroteam tuvo un año muy solitario y complejo. Aun así, logró meter al Astra en los puntos en Oschersleben (9º) y Lausitzring (8º).",
-      "image": "assets/drivers/bertolotti_2000.jpg"
-    },
-    {
-      "number": 17,
-      "name": "Alejandro Aroca",
-      "id": "alejandro-aroca",
-      "team": "Opel Team Holzer",
-      "manufacturer": "Opel",
-      "car": "Opel Astra V8 Coupé DTM 2000",
-      "points": 61,
-      "championshipPosition": 5,
-      "wins": 0,
-      "podiums": 3,
-      "bestResult": "2º",
-      "summary": "De más a menos. El inicio de Aroca fue meteórico, encadenando un podio tras otro (3º en Oschersleben, 2º en A1-Ring, 3º en el Nürburgring). Sin embargo, el tramo final de la temporada fue una pesadilla mecánica con dos abandonos consecutivos que congelaron su casillero en 61 puntos.",
-      "image": "assets/drivers/aroca_2000.jpg"
-    },
-    {
-      "number": 18,
-      "name": "Marco Zamora",
-      "id": "marco-zamora",
-      "team": "Original Teile AMG-Mercedes",
-      "manufacturer": "Mercedes-Benz",
-      "car": "AMG-Mercedes CLK-DTM 2000",
-      "points": 23,
-      "championshipPosition": 11,
-      "wins": 0,
-      "podiums": 0,
-      "bestResult": "4º",
-      "summary": "A la sombra de su compañero Cardenas, a Zamora le costó arrancar. Encontró su mejor versión en la segunda mitad del campeonato, firmando un excelente 4º puesto en Donington como su resultado de referencia.",
-      "image": "assets/drivers/zamora_2000.jpg"
-    },
-    {
-      "number": 19,
-      "name": "Oscar Cardenas",
-      "id": "oscar-cardenas",
-      "team": "Original Teile AMG-Mercedes",
-      "manufacturer": "Mercedes-Benz",
-      "car": "AMG-Mercedes CLK-DTM 2000",
-      "points": 90,
-      "championshipPosition": 3,
-      "wins": 2,
-      "podiums": 3,
-      "bestResult": "1º",
-      "summary": "La gran amenaza satélite. Cardenas demostró que los equipos de soporte de Mercedes también sabían ganar. Su victoria en el A1-Ring fue magistral, y su triunfo en Donington confirmó que rinde bajo cualquier condición. Un tercer puesto en la general totalmente consagratorio.",
-      "image": "assets/drivers/oscardenas_2000.jpg"
-    },
-    {
-      "number": 20,
-      "name": "Fabian Vazquez",
-      "id": "fabian-vazquez",
-      "team": "Abt Sportsline",
-      "manufacturer": "Audi",
-      "car": "Abt-Audi TT-R 2000",
-      "points": 52,
-      "championshipPosition": 7,
-      "wins": 1,
-      "podiums": 3,
-      "bestResult": "1º",
-      "summary": "El milagro de la temporada. Lo de Vázquez merece un capítulo aparte. Pasó las primeras seis rondas deambulando por el fondo de la parrilla y sufriendo abandonos. Pero cuando el Abt-Audi TT-R encontró el ritmo, Vázquez fue un cohete: 2º en Donington, una victoria histórica en el Nürburgring y otro 2º puesto en la final de Hockenheim. El piloto más en forma del último tercio del año.",
-      "image": "assets/drivers/vazquez_2000.jpg"
-    },
-    {
-      "number": 21,
-      "name": "Xabier Sanchez",
-      "id": "xabier-sanchez",
-      "team": "Abt Sportsline",
-      "manufacturer": "Audi",
-      "car": "Abt-Audi TT-R 2000",
-      "points": 0,
-      "championshipPosition": 21,
-      "wins": 0,
-      "podiums": 0,
-      "bestResult": "12º",
-      "summary": "La cara amarga del automovilismo. El único piloto que completó casi todo el año y se marchó con el casillero en blanco. Perderse la segunda ronda no ayudó, y la fiabilidad mecánica le dio la espalda en los momentos clave (abandonos en Donington y Hockenheim final). El paddock valora su resiliencia en un año de aprendizaje obligatorio.",
-      "image": "assets/drivers/sanchez_2000.jpg"
-    },
-    {
-      "number": 23,
-      "name": "Javier Valera",
-      "id": "javier-valera",
-      "team": "Abt Sportsline",
-      "manufacturer": "Audi",
-      "car": "Abt-Audi TT-R 2000",
-      "points": 4,
-      "championshipPosition": 18,
-      "wins": 0,
-      "podiums": 0,
-      "bestResult": "7º",
-      "summary": "El sustituto de lujo. A pesar de correr un calendario parcial de solo 4 rondas, Javier demostró que merecía el asiento puntuando con un notable 7º puesto en la penúltima ronda disputada en el Nürburgring.",
-      "image": "assets/drivers/jvalera_2000.jpg"
-    },
-    {
-      "number": 24,
-      "name": "Ronal Arevalo",
-      "id": "ronal-arevalo",
-      "team": "24h Service AMG-Mercedes",
-      "manufacturer": "Mercedes-Benz",
-      "car": "AMG-Mercedes CLK-DTM 2000",
-      "points": 3,
-      "championshipPosition": 20,
-      "wins": 0,
-      "podiums": 0,
-      "bestResult": "9º",
-      "summary": "Un año complicado en el que apenas pudo asomar la cabeza. Arañó un 9º puesto en la ronda inaugural y cerró su cuenta con un 10º puesto en la penúltima carrera.",
-      "image": "assets/drivers/arevalo_2000.jpg"
-    },
-    {
-      "number": 42,
-      "name": "Joao Falico",
-      "id": "joao-falico",
-      "team": "24h Service AMG-Mercedes",
-      "manufacturer": "Mercedes-Benz",
-      "car": "AMG-Mercedes CLK-DTM 2000",
-      "points": 4,
-      "championshipPosition": 19,
-      "wins": 0,
-      "podiums": 0,
-      "bestResult": "8º",
-      "summary": "Temporada muy sufrida para el brasileño en el equipo Service 24h. Su constancia le dio una alegría en el Sachsenring (10º) y un meritorio 8º puesto en el Nürburgring.",
-      "image": "assets/drivers/falico_2000.jpg"
-    }
-  ],
-  "teams": [
-    {
-      "id": "d2-amg-mercedes",
-      "name": "D2 AMG-Mercedes",
-      "logo": "assets/teams/mercedes.svg",
-      "carImage": "assets/teams/2000/d2-amg-mercedes-car.webp",
-      "drivers": [
-        "federico-schuin",
-        "renato-gamboni"
-      ]
-    },
-    {
-      "id": "opel-team-holzer",
-      "name": "Opel Team Holzer I",
-      "logo": "assets/teams/opel.svg",
-      "carImage": "assets/teams/2000/opel-team-holzer-car.webp",
-      "drivers": [
-        "cristian-fonsi",
-        "andrews-lozano"
-      ]
-    },
-    {
-      "id": "warsteiner-amg-mercedes",
-      "name": "Warsteiner AMG-Mercedes",
-      "logo": "assets/teams/mercedes.svg",
-      "carImage": "assets/teams/2000/warsteiner-amg-mercedes-car.webp",
-      "drivers": [
-        "juan-manuel-robaina",
-        "diego-fernandez"
-      ]
-    },
-    {
-      "id": "opel-team-phoenix",
-      "name": "Opel Team Phoenix",
-      "logo": "assets/teams/opel.svg",
-      "carImage": "assets/teams/2000/opel-team-phoenix-car.webp",
-      "drivers": [
-        "daniel-barrientos",
-        "isaac-moreno"
-      ]
-    },
-    {
-      "id": "abt-sportsline",
-      "name": "Abt Sportsline",
-      "logo": "assets/teams/audi.png",
-      "carImage": "assets/teams/2000/abt-sportsline-car.webp",
-      "drivers": [
-        "angel-valera",
-        "matias-sena"
-      ]
-    },
-    {
-      "id": "opel-team-holzer",
-      "name": "Opel Team Holzer II",
-      "logo": "assets/teams/opel.svg",
-      "carImage": "assets/teams/2000/opel-team-holzer2-car.webp",
-      "drivers": [
-        "gabriel-fava",
-        "alejandro-aroca"
-      ]
-    },
-    {
-      "id": "opel-team-irmscher",
-      "name": "Opel Team Irmscher",
-      "logo": "assets/teams/opel.svg",
-      "carImage": "assets/teams/2000/opel-team-irmscher-car.webp",
-      "drivers": [
-        "martin-acuña"
-      ]
-    },
-    {
-      "id": "euroteam",
-      "name": "Euroteam",
-      "logo": "assets/teams/opel.svg",
-      "carImage": "assets/teams/2000/euroteam-car.webp",
-      "drivers": [
-        "valerio-bertolotti"
-      ]
-    },
-    {
-      "id": "original-teile-amg-mercedes",
-      "name": "Original-Teile AMG-Mercedes",
-      "logo": "assets/teams/mercedes.svg",
-      "carImage": "assets/teams/2000/original-teile-amg-mercedes-car.webp",
-      "drivers": [
-        "marco-zamora",
-        "oscar-cardenas"
-      ]
-    },
-    {
-      "id": "abt-sportsline2",
-      "name": "Abt Sportsline II",
-      "logo": "assets/teams/audi.png",
-      "carImage": "assets/teams/2000/abt-sportsline2-car.webp",
-      "drivers": [
-        "fabian-vazquez",
-        "xabier-sanchez"
-      ]
-    },
-    {
-      "id": "abt-sportsline3",
-      "name": "Abt Sportsline II",
-      "logo": "assets/teams/audi.png",
-      "carImage": "assets/teams/2000/abt-sportsline2-car.webp",
-      "drivers": [
-        "javier-valera"
-      ]
-    },
-    {
-      "id": "service-24h-amg-mercedes",
-      "name": "Service 24h AMG-Mercedes",
-      "logo": "assets/teams/mercedes.svg",
-      "carImage": "assets/teams/2000/service-24h-amg-mercedes-car.webp",
-      "drivers": [
-        "ronal-arevalo",
-        "joao-falico"
-      ]
-    }
-  ]
+  {
+   "code": "A1R",
+   "country": "AT"
+  },
+  {
+   "code": "SAC",
+   "country": "DE"
+  },
+  {
+   "code": "NUR",
+   "country": "DE"
+  },
+  {
+   "code": "LAU",
+   "country": "DE"
+  },
+  {
+   "code": "OSC",
+   "country": "DE"
+  },
+  {
+   "code": "DON",
+   "country": "GB"
+  },
+  {
+   "code": "NUR",
+   "country": "DE"
+  },
+  {
+   "code": "HOC",
+   "country": "DE"
+  }
+ ],
+ "roundsPlayed": 10,
+ "entries": [
+  {
+   "id": "federico-schuin",
+   "name": "Federico Schuin",
+   "country": "AR",
+   "number": 1,
+   "team": "D2 AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "renato-gamboni",
+   "name": "Renato Gamboni",
+   "country": "AR",
+   "number": 2,
+   "team": "D2 AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "juan-manuel-robaina",
+   "name": "Juan Manuel Robaina",
+   "country": "UY",
+   "number": 5,
+   "team": "Warsteiner AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "diego-fernandez",
+   "name": "Diego Fernandez",
+   "country": "ES",
+   "number": 6,
+   "team": "Warsteiner AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "marco-zamora",
+   "name": "Marco Zamora",
+   "country": "VE",
+   "number": 18,
+   "team": "Original-Teile AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "oscar-cardenas",
+   "name": "Oscar Cardenas",
+   "country": "CO",
+   "number": 19,
+   "team": "Original-Teile AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "ronal-arevalo",
+   "name": "Ronal Arevalo",
+   "country": "CO",
+   "number": 24,
+   "team": "Service 24h AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "joao-falico",
+   "name": "Joao Falico",
+   "country": "BR",
+   "number": 42,
+   "team": "Service 24h AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "cristian-fonsi",
+   "name": "Cristian Fonsi",
+   "country": "AR",
+   "number": 3,
+   "team": "Opel Team Holzer",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "andrews-lozano",
+   "name": "Andrews Lozano",
+   "country": "CO",
+   "number": 4,
+   "team": "Opel Team Holzer",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "gabriel-fava",
+   "name": "Gabriel Fava",
+   "country": "AR",
+   "number": 11,
+   "team": "Opel Team Holzer",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "alejandro-aroca",
+   "name": "Alejandro Aroca",
+   "country": "ES",
+   "number": 17,
+   "team": "Opel Team Holzer",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "daniel-barrientos",
+   "name": "Daniel Barrientos",
+   "country": "CO",
+   "number": 7,
+   "team": "Opel Team Phoenix",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "isaac-moreno",
+   "name": "Isaac Moreno",
+   "country": "EC",
+   "number": 8,
+   "team": "Opel Team Phoenix",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "martin-acuña",
+   "name": "Martin Acuña",
+   "country": "AR",
+   "number": 12,
+   "team": "Opel Team Irmscher",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "valerio-bertolotti",
+   "name": "Valerio Bertolotti",
+   "country": "IT",
+   "number": 16,
+   "team": "Euroteam",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "angel-valera",
+   "name": "Angel Valera",
+   "country": "ES",
+   "number": 9,
+   "team": "Abt Sportsline",
+   "manufacturer": "Audi",
+   "car": "Abt-Audi TT-R 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "matias-sena",
+   "name": "Matias Sena",
+   "country": "UY",
+   "number": 10,
+   "team": "Abt Sportsline",
+   "manufacturer": "Audi",
+   "car": "Abt-Audi TT-R 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "fabian-vazquez",
+   "name": "Fabian Vazquez",
+   "country": "CO",
+   "number": 20,
+   "team": "Abt Sportsline",
+   "manufacturer": "Audi",
+   "car": "Abt-Audi TT-R 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "xabier-sanchez",
+   "name": "Xabier Sanchez",
+   "country": "ES",
+   "number": 21,
+   "team": "Abt Sportsline",
+   "manufacturer": "Audi",
+   "car": "Abt-Audi TT-R 2000",
+   "rounds": "1, 3-10"
+  },
+  {
+   "id": "javier-valera",
+   "name": "Javier Valera",
+   "country": "ES",
+   "number": 23,
+   "team": "Abt Sportsline",
+   "manufacturer": "Audi",
+   "car": "Abt-Audi TT-R 2000",
+   "rounds": "2, 8-10"
+  }
+ ],
+ "standings": [
+  {
+   "pos": 1,
+   "id": "federico-schuin",
+   "name": "Federico Schuin",
+   "country": "AR",
+   "results": [
+    1,
+    1,
+    6,
+    2,
+    2,
+    1,
+    11,
+    3,
+    2,
+    1
+   ],
+   "points": 143
+  },
+  {
+   "pos": 2,
+   "id": "renato-gamboni",
+   "name": "Renato Gamboni",
+   "country": "AR",
+   "results": [
+    2,
+    2,
+    4,
+    1,
+    1,
+    "Ret",
+    2,
+    "Ret",
+    3,
+    6
+   ],
+   "points": 113
+  },
+  {
+   "pos": 3,
+   "id": "oscar-cardenas",
+   "name": "Oscar Cardenas",
+   "country": "CO",
+   "results": [
+    7,
+    7,
+    1,
+    4,
+    10,
+    2,
+    6,
+    1,
+    15,
+    4
+   ],
+   "points": 90
+  },
+  {
+   "pos": 4,
+   "id": "cristian-fonsi",
+   "name": "Cristian Fonsi",
+   "country": "AR",
+   "results": [
+    3,
+    5,
+    7,
+    3,
+    4,
+    16,
+    1,
+    6,
+    "Ret",
+    3
+   ],
+   "points": 84
+  },
+  {
+   "pos": 5,
+   "id": "alejandro-aroca",
+   "name": "Alejandro Aroca",
+   "country": "ES",
+   "results": [
+    "Ret",
+    3,
+    2,
+    6,
+    3,
+    5,
+    13,
+    5,
+    "Ret",
+    "Ret"
+   ],
+   "points": 61
+  },
+  {
+   "pos": 6,
+   "id": "gabriel-fava",
+   "name": "Gabriel Fava",
+   "country": "AR",
+   "results": [
+    6,
+    4,
+    "Ret",
+    5,
+    16,
+    4,
+    4,
+    7,
+    5,
+    "Ret"
+   ],
+   "points": 56
+  },
+  {
+   "pos": 7,
+   "id": "fabian-vazquez",
+   "name": "Fabian Vazquez",
+   "country": "CO",
+   "results": [
+    "Ret",
+    16,
+    13,
+    9,
+    "Ret",
+    "Ret",
+    "Ret",
+    2,
+    1,
+    2
+   ],
+   "points": 52
+  },
+  {
+   "pos": 8,
+   "id": "diego-fernandez",
+   "name": "Diego Fernandez",
+   "country": "ES",
+   "results": [
+    4,
+    6,
+    3,
+    "Ret",
+    6,
+    7,
+    5,
+    10,
+    14,
+    16
+   ],
+   "points": 47
+  },
+  {
+   "pos": 9,
+   "id": "andrews-lozano",
+   "name": "Andrews Lozano",
+   "country": "CO",
+   "results": [
+    8,
+    "Ret",
+    5,
+    7,
+    7,
+    17,
+    3,
+    8,
+    4,
+    13
+   ],
+   "points": 44
+  },
+  {
+   "pos": 10,
+   "id": "juan-manuel-robaina",
+   "name": "Juan Manuel Robaina",
+   "country": "UY",
+   "results": [
+    "Ret",
+    8,
+    10,
+    "Ret",
+    5,
+    3,
+    8,
+    13,
+    "Ret",
+    15
+   ],
+   "points": 27
+  },
+  {
+   "pos": 11,
+   "id": "marco-zamora",
+   "name": "Marco Zamora",
+   "country": "VE",
+   "results": [
+    "Ret",
+    10,
+    "Ret",
+    "Ret",
+    9,
+    15,
+    9,
+    4,
+    6,
+    9
+   ],
+   "points": 23
+  },
+  {
+   "pos": 12,
+   "id": "daniel-barrientos",
+   "name": "Daniel Barrientos",
+   "country": "CO",
+   "results": [
+    5,
+    14,
+    9,
+    16,
+    18,
+    18,
+    7,
+    "Ret",
+    8,
+    7
+   ],
+   "points": 21
+  },
+  {
+   "pos": 13,
+   "id": "isaac-moreno",
+   "name": "Isaac Moreno",
+   "country": "EC",
+   "results": [
+    13,
+    "Ret",
+    14,
+    14,
+    13,
+    9,
+    "Ret",
+    "Ret",
+    11,
+    5
+   ],
+   "points": 10
+  },
+  {
+   "pos": 14,
+   "id": "martin-acuña",
+   "name": "Martin Acuña",
+   "country": "AR",
+   "results": [
+    10,
+    12,
+    8,
+    "Ret",
+    17,
+    6,
+    15,
+    "Ret",
+    "Ret",
+    17
+   ],
+   "points": 10
+  },
+  {
+   "pos": 15,
+   "id": "matias-sena",
+   "name": "Matias Sena",
+   "country": "UY",
+   "results": [
+    11,
+    17,
+    15,
+    11,
+    14,
+    10,
+    10,
+    16,
+    9,
+    8
+   ],
+   "points": 7
+  },
+  {
+   "pos": 16,
+   "id": "angel-valera",
+   "name": "Angel Valera",
+   "country": "ES",
+   "results": [
+    "Ret",
+    13,
+    12,
+    8,
+    12,
+    14,
+    "Ret",
+    9,
+    13,
+    10
+   ],
+   "points": 6
+  },
+  {
+   "pos": 17,
+   "id": "valerio-bertolotti",
+   "name": "Valerio Bertolotti",
+   "country": "IT",
+   "results": [
+    14,
+    9,
+    11,
+    12,
+    "Ret",
+    8,
+    16,
+    12,
+    16,
+    18
+   ],
+   "points": 5
+  },
+  {
+   "pos": 18,
+   "id": "javier-valera",
+   "name": "Javier Valera",
+   "country": "ES",
+   "results": [
+    "",
+    18,
+    "",
+    "",
+    "",
+    "",
+    "",
+    15,
+    7,
+    12
+   ],
+   "points": 4
+  },
+  {
+   "pos": 19,
+   "id": "joao-falico",
+   "name": "Joao Falico",
+   "country": "BR",
+   "results": [
+    12,
+    11,
+    17,
+    10,
+    8,
+    11,
+    14,
+    11,
+    "Ret",
+    14
+   ],
+   "points": 4
+  },
+  {
+   "pos": 20,
+   "id": "ronal-arevalo",
+   "name": "Ronal Arevalo",
+   "country": "CO",
+   "results": [
+    9,
+    15,
+    16,
+    13,
+    11,
+    12,
+    12,
+    14,
+    10,
+    11
+   ],
+   "points": 3
+  },
+  {
+   "pos": 21,
+   "id": "xabier-sanchez",
+   "name": "Xabier Sanchez",
+   "country": "ES",
+   "results": [
+    15,
+    "",
+    19,
+    15,
+    15,
+    13,
+    17,
+    "Ret",
+    12,
+    "Ret"
+   ],
+   "points": 0
+  }
+ ]
 }

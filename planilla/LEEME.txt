@@ -1,0 +1,3 @@
+Subí acá tu planilla (por ejemplo "Neo-FISA DTM.ods").
+Cada vez que la subas, GitHub actualiza los resultados de la página solo.
+Dejá un solo archivo .ods en esta carpeta.

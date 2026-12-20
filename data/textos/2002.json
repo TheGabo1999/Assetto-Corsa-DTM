@@ -1,0 +1,115 @@
+{
+ "year": 2002,
+ "teams": [
+  {
+   "id": "hwa-team",
+   "name": "Vodafone AMG-Mercedes",
+   "logo": "assets/teams/mercedes.svg",
+   "carImage": "assets/teams/2002/vodafone-amg-mercedes-car.webp",
+   "drivers": [
+    "federico-schuin",
+    "alejandro-aroca"
+   ]
+  },
+  {
+   "id": "abt-sportsline",
+   "name": "Team Abt Sportsline",
+   "logo": "assets/teams/audi.png",
+   "carImage": "assets/teams/2002/team-abt-sportsline-car.webp",
+   "drivers": [
+    "angel-valera",
+    "renato-gamboni"
+   ]
+  },
+  {
+   "id": "abt-sportsline",
+   "name": "Team Abt",
+   "logo": "assets/teams/audi.png",
+   "carImage": "assets/teams/2002/team-abt-car.webp",
+   "drivers": [
+    "cristian-fonsi",
+    "sebastiano-elivar"
+   ]
+  },
+  {
+   "id": "hwa-team",
+   "name": "Warsteiner AMG-Mercedes",
+   "logo": "assets/teams/mercedes.svg",
+   "carImage": "assets/teams/2002/warsteiner-amg-mercedes-car.webp",
+   "drivers": [
+    "juan-manuel-robaina",
+    "agustin-martinez"
+   ]
+  },
+  {
+   "id": "opel-team-phoenix",
+   "name": "OPC Team Phoenix",
+   "logo": "assets/teams/opel.svg",
+   "carImage": "assets/teams/2002/opc-team-phoenix-car.webp",
+   "drivers": [
+    "daniel-barrientos",
+    "isaac-moreno"
+   ]
+  },
+  {
+   "id": "persson-motorsport",
+   "name": "Original-Teile AMG-Mercedes",
+   "logo": "assets/teams/mercedes.svg",
+   "carImage": "assets/teams/2002/original-teile-amg-mercedes-car.webp",
+   "drivers": [
+    "oscar-cardenas",
+    "antonio-montoya"
+   ]
+  },
+  {
+   "id": "opel-team-holzer",
+   "name": "OPC Team Holzer",
+   "logo": "assets/teams/opel.svg",
+   "carImage": "assets/teams/2002/opc-team-holzer-car.webp",
+   "drivers": [
+    "andrews-lozano",
+    "gabriel-fava"
+   ]
+  },
+  {
+   "id": "manthey-racing",
+   "name": "Oase/CEB AMG-Mercedes",
+   "logo": "assets/teams/mercedes.svg",
+   "carImage": "assets/teams/2002/oase-ceb-amg-mercedes-car.webp",
+   "drivers": [
+    "marco-zamora",
+    "martin-acuña"
+   ]
+  },
+  {
+   "id": "euroteam",
+   "name": "OPC Euroteam",
+   "logo": "assets/teams/opel.svg",
+   "carImage": "assets/teams/2002/opc-euroteam-car.webp",
+   "drivers": [
+    "fabian-vazquez",
+    "diego-fernandez"
+   ]
+  },
+  {
+   "id": "abt-sportsline-junior",
+   "name": "Team Abt Sportsline Junior",
+   "logo": "assets/teams/audi.png",
+   "carImage": "assets/teams/2002/team-abt-sportsline-junior-car.webp",
+   "drivers": [
+    "mauricio-guerrero"
+   ]
+  },
+  {
+   "id": "team-rosberg",
+   "name": "Service 24h AMG-Mercedes",
+   "logo": "assets/teams/mercedes.svg",
+   "carImage": "assets/teams/2002/service-24h-amg-mercedes-car.webp",
+   "drivers": [
+    "valerio-bertolotti",
+    "matias-sena"
+   ]
+  }
+ ],
+ "title": "Temporada 2002 del DTM"
+}
