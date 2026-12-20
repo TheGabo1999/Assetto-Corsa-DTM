@@ -67,7 +67,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
 
 /* Banderas y cascos */
 img.fl { width: 20px; height: 14px; border-radius: 2px; object-fit: cover; vertical-align: -1px; }
-img.h { width: 40px; height: 40px; object-fit: contain; flex: none; }
+img.h { width: 40px; height: 220px; object-fit: contain; flex: none; }
 
 /* Campeones */
 .champs { display: flex; gap: 10px; flex-wrap: wrap; }
