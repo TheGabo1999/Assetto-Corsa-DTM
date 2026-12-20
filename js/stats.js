@@ -56,6 +56,10 @@ function renderAllStats() {
   STATS_CONFIG.forEach(stat => {
     renderStatSection(stat);
   });
+
+  if (!statsContent.children.length) {
+    statsContent.innerHTML = "<p>Las estadísticas aparecen cuando se corra la primera carrera.</p>";
+  }
 }
 
 function renderStatSection({ key, label }) {

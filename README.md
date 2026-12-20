@@ -59,6 +59,11 @@ Lee cada hoja con nombre de año (2000, 2001, ...) y escribe
 que la planilla, no lo pisa, para no perder datos por usar una copia vieja.
 Para pisarlo igual: `python tools/exportar_planilla.py planilla.ods --forzar`.
 
+## Simulaciones anteriores
+
+`data/archivo/` guarda los datos de simulaciones anteriores tal como estaban
+(resultados, textos y fichas). La página no los muestra.
+
 ## Cascos
 
 Las páginas usan versiones livianas en `assets/cascos/`. Cuando agregues un

@@ -73,7 +73,7 @@ DTM.load().then(db => {
   </div></section>
   <section class="band alt"><div class="wrap">
     <h2>Récords</h2>
-    <div class="recs">${records(db).map(([v, t]) => `<div class="rec"><strong>${v}</strong><span>${t}</span></div>`).join("")}</div>
+    ${(r => r.length ? `<div class="recs">${r.map(([v, t]) => `<div class="rec"><strong>${v}</strong><span>${t}</span></div>`).join("")}</div>` : `<p class="note">Los récords aparecen cuando se corra la primera carrera.</p>`)(records(db))}
   </div></section>
   ${Object.keys(titles).length ? `<section class="band"><div class="wrap">
     <h2>Títulos</h2>
