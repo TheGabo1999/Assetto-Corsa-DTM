@@ -1,0 +1,45 @@
+# Cuando subís una imagen a assets/helmets, GitHub genera la versión liviana
+# que usa la página (assets/cascos). No hace falta instalar nada.
+name: Cascos
+
+on:
+  push:
+    paths:
+      - "assets/helmets/**"
+      - "data/drivers.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guardar-en-repo
+  cancel-in-progress: false
+
+jobs:
+  cascos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generar los cascos livianos
+        run: |
+          pip install pillow
+          python tools/optimizar_cascos.py
+
+      - name: Guardar los cascos en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cascos
+          if git diff --cached --quiet; then
+            echo "No hay cascos nuevos."
+          else
+            git commit -m "Cascos actualizados"
+            git pull --rebase
+            git push
+          fi

@@ -66,13 +66,16 @@ Para pisarlo igual: `python tools/exportar_planilla.py planilla.ods --forzar`.
 
 ## Cascos
 
-Las páginas usan versiones livianas en `assets/cascos/`. Cuando agregues un
-casco nuevo en `assets/helmets/` y lo pongas en `data/drivers.json`, corré:
+Para agregar o cambiar el casco de un piloto:
 
-```
-pip install pillow
-python tools/optimizar_cascos.py
-```
+1. Guardá la imagen con el nombre del piloto en minúsculas y con guiones, por
+   ejemplo `federico-schuin.png` (sirve `.png`, `.jpg` o `.webp`).
+2. En GitHub, entrá a la carpeta `assets/helmets`, tocá **Add file** y después
+   **Upload files**, arrastrá la imagen y tocá **Commit changes**.
+
+GitHub genera solo la versión liviana que usa la página (`assets/cascos`), en
+uno o dos minutos. Si ya había una imagen con ese nombre, se reemplaza. Sirve
+también para pilotos nuevos que aparecen en la planilla.
 
 ## Probar en tu computadora
 
