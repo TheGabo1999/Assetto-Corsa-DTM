@@ -1,0 +1,659 @@
+{
+ "year": 2000,
+ "rounds": [
+  {
+   "code": "HOC",
+   "country": "DE"
+  },
+  {
+   "code": "OSC",
+   "country": "DE"
+  },
+  {
+   "code": "A1R",
+   "country": "AT"
+  },
+  {
+   "code": "SAC",
+   "country": "DE"
+  },
+  {
+   "code": "NUR",
+   "country": "DE"
+  },
+  {
+   "code": "LAU",
+   "country": "DE"
+  },
+  {
+   "code": "OSC",
+   "country": "DE"
+  },
+  {
+   "code": "DON",
+   "country": "GB"
+  },
+  {
+   "code": "NUR",
+   "country": "DE"
+  },
+  {
+   "code": "HOC",
+   "country": "DE"
+  }
+ ],
+ "roundsPlayed": 10,
+ "entries": [
+  {
+   "id": "federico-schuin",
+   "name": "Federico Schuin",
+   "country": "AR",
+   "number": 1,
+   "team": "D2 AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "renato-gamboni",
+   "name": "Renato Gamboni",
+   "country": "AR",
+   "number": 2,
+   "team": "D2 AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "juan-manuel-robaina",
+   "name": "Juan Manuel Robaina",
+   "country": "UY",
+   "number": 5,
+   "team": "Warsteiner AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "diego-fernandez",
+   "name": "Diego Fernandez",
+   "country": "ES",
+   "number": 6,
+   "team": "Warsteiner AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "marco-zamora",
+   "name": "Marco Zamora",
+   "country": "VE",
+   "number": 18,
+   "team": "Original-Teile AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "oscar-cardenas",
+   "name": "Oscar Cardenas",
+   "country": "CO",
+   "number": 19,
+   "team": "Original-Teile AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "ronal-arevalo",
+   "name": "Ronal Arevalo",
+   "country": "CO",
+   "number": 24,
+   "team": "Service 24h AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "joao-falico",
+   "name": "Joao Falico",
+   "country": "BR",
+   "number": 42,
+   "team": "Service 24h AMG Mercedes",
+   "manufacturer": "Mercedes-Benz",
+   "car": "AMG-Mercedes CLK-DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "cristian-fonsi",
+   "name": "Cristian Fonsi",
+   "country": "AR",
+   "number": 3,
+   "team": "Opel Team Holzer",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "andrews-lozano",
+   "name": "Andrews Lozano",
+   "country": "CO",
+   "number": 4,
+   "team": "Opel Team Holzer",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "gabriel-fava",
+   "name": "Gabriel Fava",
+   "country": "AR",
+   "number": 11,
+   "team": "Opel Team Holzer",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "alejandro-aroca",
+   "name": "Alejandro Aroca",
+   "country": "ES",
+   "number": 17,
+   "team": "Opel Team Holzer",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "daniel-barrientos",
+   "name": "Daniel Barrientos",
+   "country": "CO",
+   "number": 7,
+   "team": "Opel Team Phoenix",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "isaac-moreno",
+   "name": "Isaac Moreno",
+   "country": "EC",
+   "number": 8,
+   "team": "Opel Team Phoenix",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "martin-acuña",
+   "name": "Martin Acuña",
+   "country": "AR",
+   "number": 12,
+   "team": "Opel Team Irmscher",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "valerio-bertolotti",
+   "name": "Valerio Bertolotti",
+   "country": "IT",
+   "number": 16,
+   "team": "Euroteam",
+   "manufacturer": "Opel",
+   "car": "Opel Astra V8 Coupé DTM 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "angel-valera",
+   "name": "Angel Valera",
+   "country": "ES",
+   "number": 9,
+   "team": "Abt Sportsline",
+   "manufacturer": "Audi",
+   "car": "Abt-Audi TT-R 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "matias-sena",
+   "name": "Matias Sena",
+   "country": "UY",
+   "number": 10,
+   "team": "Abt Sportsline",
+   "manufacturer": "Audi",
+   "car": "Abt-Audi TT-R 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "fabian-vazquez",
+   "name": "Fabian Vazquez",
+   "country": "CO",
+   "number": 20,
+   "team": "Abt Sportsline",
+   "manufacturer": "Audi",
+   "car": "Abt-Audi TT-R 2000",
+   "rounds": "All"
+  },
+  {
+   "id": "xabier-sanchez",
+   "name": "Xabier Sanchez",
+   "country": "ES",
+   "number": 21,
+   "team": "Abt Sportsline",
+   "manufacturer": "Audi",
+   "car": "Abt-Audi TT-R 2000",
+   "rounds": "1, 3-10"
+  },
+  {
+   "id": "javier-valera",
+   "name": "Javier Valera",
+   "country": "ES",
+   "number": 23,
+   "team": "Abt Sportsline",
+   "manufacturer": "Audi",
+   "car": "Abt-Audi TT-R 2000",
+   "rounds": "2, 8-10"
+  }
+ ],
+ "standings": [
+  {
+   "pos": 1,
+   "id": "federico-schuin",
+   "name": "Federico Schuin",
+   "country": "AR",
+   "results": [
+    1,
+    1,
+    6,
+    2,
+    2,
+    1,
+    11,
+    3,
+    2,
+    1
+   ],
+   "points": 143
+  },
+  {
+   "pos": 2,
+   "id": "renato-gamboni",
+   "name": "Renato Gamboni",
+   "country": "AR",
+   "results": [
+    2,
+    2,
+    4,
+    1,
+    1,
+    "Ret",
+    2,
+    "Ret",
+    3,
+    6
+   ],
+   "points": 113
+  },
+  {
+   "pos": 3,
+   "id": "oscar-cardenas",
+   "name": "Oscar Cardenas",
+   "country": "CO",
+   "results": [
+    7,
+    7,
+    1,
+    4,
+    10,
+    2,
+    6,
+    1,
+    15,
+    4
+   ],
+   "points": 90
+  },
+  {
+   "pos": 4,
+   "id": "cristian-fonsi",
+   "name": "Cristian Fonsi",
+   "country": "AR",
+   "results": [
+    3,
+    5,
+    7,
+    3,
+    4,
+    16,
+    1,
+    6,
+    "Ret",
+    3
+   ],
+   "points": 84
+  },
+  {
+   "pos": 5,
+   "id": "alejandro-aroca",
+   "name": "Alejandro Aroca",
+   "country": "ES",
+   "results": [
+    "Ret",
+    3,
+    2,
+    6,
+    3,
+    5,
+    13,
+    5,
+    "Ret",
+    "Ret"
+   ],
+   "points": 61
+  },
+  {
+   "pos": 6,
+   "id": "gabriel-fava",
+   "name": "Gabriel Fava",
+   "country": "AR",
+   "results": [
+    6,
+    4,
+    "Ret",
+    5,
+    16,
+    4,
+    4,
+    7,
+    5,
+    "Ret"
+   ],
+   "points": 56
+  },
+  {
+   "pos": 7,
+   "id": "fabian-vazquez",
+   "name": "Fabian Vazquez",
+   "country": "CO",
+   "results": [
+    "Ret",
+    16,
+    13,
+    9,
+    "Ret",
+    "Ret",
+    "Ret",
+    2,
+    1,
+    2
+   ],
+   "points": 52
+  },
+  {
+   "pos": 8,
+   "id": "diego-fernandez",
+   "name": "Diego Fernandez",
+   "country": "ES",
+   "results": [
+    4,
+    6,
+    3,
+    "Ret",
+    6,
+    7,
+    5,
+    10,
+    14,
+    16
+   ],
+   "points": 47
+  },
+  {
+   "pos": 9,
+   "id": "andrews-lozano",
+   "name": "Andrews Lozano",
+   "country": "CO",
+   "results": [
+    8,
+    "Ret",
+    5,
+    7,
+    7,
+    17,
+    3,
+    8,
+    4,
+    13
+   ],
+   "points": 44
+  },
+  {
+   "pos": 10,
+   "id": "juan-manuel-robaina",
+   "name": "Juan Manuel Robaina",
+   "country": "UY",
+   "results": [
+    "Ret",
+    8,
+    10,
+    "Ret",
+    5,
+    3,
+    8,
+    13,
+    "Ret",
+    15
+   ],
+   "points": 27
+  },
+  {
+   "pos": 11,
+   "id": "marco-zamora",
+   "name": "Marco Zamora",
+   "country": "VE",
+   "results": [
+    "Ret",
+    10,
+    "Ret",
+    "Ret",
+    9,
+    15,
+    9,
+    4,
+    6,
+    9
+   ],
+   "points": 23
+  },
+  {
+   "pos": 12,
+   "id": "daniel-barrientos",
+   "name": "Daniel Barrientos",
+   "country": "CO",
+   "results": [
+    5,
+    14,
+    9,
+    16,
+    18,
+    18,
+    7,
+    "Ret",
+    8,
+    7
+   ],
+   "points": 21
+  },
+  {
+   "pos": 13,
+   "id": "isaac-moreno",
+   "name": "Isaac Moreno",
+   "country": "EC",
+   "results": [
+    13,
+    "Ret",
+    14,
+    14,
+    13,
+    9,
+    "Ret",
+    "Ret",
+    11,
+    5
+   ],
+   "points": 10
+  },
+  {
+   "pos": 14,
+   "id": "martin-acuña",
+   "name": "Martin Acuña",
+   "country": "AR",
+   "results": [
+    10,
+    12,
+    8,
+    "Ret",
+    17,
+    6,
+    15,
+    "Ret",
+    "Ret",
+    17
+   ],
+   "points": 10
+  },
+  {
+   "pos": 15,
+   "id": "matias-sena",
+   "name": "Matias Sena",
+   "country": "UY",
+   "results": [
+    11,
+    17,
+    15,
+    11,
+    14,
+    10,
+    10,
+    16,
+    9,
+    8
+   ],
+   "points": 7
+  },
+  {
+   "pos": 16,
+   "id": "angel-valera",
+   "name": "Angel Valera",
+   "country": "ES",
+   "results": [
+    "Ret",
+    13,
+    12,
+    8,
+    12,
+    14,
+    "Ret",
+    9,
+    13,
+    10
+   ],
+   "points": 6
+  },
+  {
+   "pos": 17,
+   "id": "valerio-bertolotti",
+   "name": "Valerio Bertolotti",
+   "country": "IT",
+   "results": [
+    14,
+    9,
+    11,
+    12,
+    "Ret",
+    8,
+    16,
+    12,
+    16,
+    18
+   ],
+   "points": 5
+  },
+  {
+   "pos": 18,
+   "id": "javier-valera",
+   "name": "Javier Valera",
+   "country": "ES",
+   "results": [
+    "",
+    18,
+    "",
+    "",
+    "",
+    "",
+    "",
+    15,
+    7,
+    12
+   ],
+   "points": 4
+  },
+  {
+   "pos": 19,
+   "id": "joao-falico",
+   "name": "Joao Falico",
+   "country": "BR",
+   "results": [
+    12,
+    11,
+    17,
+    10,
+    8,
+    11,
+    14,
+    11,
+    "Ret",
+    14
+   ],
+   "points": 4
+  },
+  {
+   "pos": 20,
+   "id": "ronal-arevalo",
+   "name": "Ronal Arevalo",
+   "country": "CO",
+   "results": [
+    9,
+    15,
+    16,
+    13,
+    11,
+    12,
+    12,
+    14,
+    10,
+    11
+   ],
+   "points": 3
+  },
+  {
+   "pos": 21,
+   "id": "xabier-sanchez",
+   "name": "Xabier Sanchez",
+   "country": "ES",
+   "results": [
+    15,
+    "",
+    19,
+    15,
+    15,
+    13,
+    17,
+    "Ret",
+    12,
+    "Ret"
+   ],
+   "points": 0
+  }
+ ]
+}

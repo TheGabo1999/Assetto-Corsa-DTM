@@ -1,0 +1,964 @@
+{
+  "drivers": [
+    {
+      "id": "agustin-martinez",
+      "name": "Agustin Martinez",
+      "country": "ES",
+      "debut": 2002,
+      "helmet": "assets/helmets/martinez.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2002,
+        "team": "Warsteiner AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2002",
+        "championshipPosition": "",
+        "points": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 0,
+        "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "alejandro-aroca",
+      "name": "Alejandro Aroca",
+      "country": "ES",
+      "debut": 2000,
+      "helmet": "assets/helmets/aroca.png",
+      "careerHighlight1": "- 5º en 2000",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Opel Team Holzer",
+        "car": "Opel Astra V8 Coupé DTM 2000",
+        "championshipPosition": 5,
+        "points": 61,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 2,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Un año de contrastes y velocidad pura. Tras un doloroso abandono en la fecha inaugural, encadenó podios consecutivos que ilusionaron a las filas de Opel. Su agresividad le permitió sumar puntos valiosos en la etapa central del calendario, manteniéndose firmemente en la lucha alta. Lamentablemente, un cierre de año para el olvido con dos ceros consecutivos manchó una temporada que prometía mucho más."
+        },
+        {
+        "year": 2001,
+        "team": "OPC Team Holzer",
+        "car": "Opel Astra V8 Coupé 2001",
+        "championshipPosition": 2,
+        "points": 123,
+        "wins": 2,
+        "podiums": 6,
+        "poles": 3,
+        "fastestLaps": 3,
+        "races": 10,
+        "summary": "Lo de Aroca fue heroico y trágico a la vez. Perder el título por solo 3 puntos ante su compañero de equipo es un trago amargo. Fue el que mas veces subió al podio (6), pero esa regularidad no fue suficiente para contrarrestar la velocidad de Schuin. 2002 promete ser el año para Aroca."
+        }
+      ]
+    },
+    {
+      "id": "andrews-lozano",
+      "name": "Andrews Lozano",
+      "country": "CO",
+      "debut": 2000,
+      "helmet": "assets/helmets/lozano.png",
+      "careerHighlight1": "- 9º en 2000",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Opel Team Holzer",
+        "car": "Opel Astra V8 Coupé DTM 2000",
+        "championshipPosition": 9,
+        "points": 44,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Destellos de grandeza en un mar de irregularidad. Lozano demostró ser capaz de lo mejor y lo peor a lo largo de la temporada. Su pico máximo llegó con un fantástico podio en la segunda carrera de Oschersleben, donde expuso su talento puro bajo presión. No obstante, las malas clasificaciones y los múltiples finales en la parte baja de la tabla le impidieron construir una campaña estable. "
+        },
+        {
+        "year": 2001,
+        "team": "OPC Team Holzer",
+        "car": "Opel Astra V8 Coupé 2001",
+        "championshipPosition": 10,
+        "points": 36,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Lozano tuvo un año gris. Sus podios en Lausitzring y A1-Ring fueron un espejismo en medio de abandonos y carreras dificiles. Acabó con 36 puntos siendo superado por ambos de sus compañeros."
+        }
+      ]
+    },
+    {
+      "id": "angel-valera",
+      "name": "Angel Valera",
+      "country": "ES",
+      "debut": 2000,
+      "helmet": "assets/helmets/avalera.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Abt Sportsline",
+        "car": "Abt-Audi TT-R 2000",
+        "championshipPosition": 16,
+        "points": 6,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Un único acierto y mucho sufrimiento. La dura realidad técnica de su montura limitó sus opciones reales de competir desde el primer semáforo. Su momento de gloria llegó en Sachsenring, donde logró exprimir su vehículo hasta un destacable octavo puesto. El resto del año fue una batalla constante por sobrevivir a la adversidad técnica en la zona baja de la tabla."
+        },
+        {
+        "year": 2001,
+        "team": "Team Abt Sportsline",
+        "car": "Audi TT-R DTM 2001",
+        "championshipPosition": 3,
+        "points": 74,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 0,
+        "fastestLaps": 2,
+        "races": 10,
+        "summary": "En un año donde Mercedes y Opel se llevaban los titulares, Valera puso al Audi TT-R en el mapa. Su victoria en el A1-Ring fue una lección de pilotaje. Con 74 puntos, salvó la cara de un equipo Abt que por momentos parecía perdido, consolidándose como el mejor del resto detrás de las flechas de plata."
+        }
+      ]
+    },
+    {
+      "id": "antonio-montoya",
+      "name": "Antonio Montoya",
+      "country": "ES",
+      "debut": 2002,
+      "helmet": "assets/helmets/montoya.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2002,
+        "team": "Original-Teile AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2001",
+        "championshipPosition": "",
+        "points": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 0,
+        "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "benjamin-meneses",
+      "name": "Benjamin Meneses",
+      "country": "CL",
+      "debut": 2001,
+      "helmet": "assets/helmets/meneses.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2001,
+        "team": "Mamerow Racing Team",
+        "car": "Opel Astra V8 Coupé 2000",
+        "championshipPosition": 18,
+        "points": 4,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Con el Opel del Mamerow Racing, Meneses solo pudo pescar 4 puntos en Oschersleben. El resto del año fue una batalla perdida contra la falta de fiabilidad y el ritmo de los equipos grandes."
+        }
+      ]
+    },
+    {
+      "id": "cristian-fonsi",
+      "name": "Cristian Fonsi",
+      "country": "AR",
+      "debut": 2000,
+      "helmet": "assets/helmets/fonsi.png",
+      "careerHighlight1": "- 4º en 2000",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Opel Team Holzer",
+        "car": "Opel Astra V8 Coupé DTM 2000",
+        "championshipPosition": 4,
+        "points": 84,
+        "wins": 1,
+        "podiums": 4,
+        "poles": 2,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "El estandarte de la resistencia de Opel. Ante el abrumador dominio inicial de Mercedes, Fonsi fue la principal punta de lanza del equipo Holzer. Su persistencia encontró recompensa con una gran victoria en la segunda visita a Oschersleben y constantes apariciones en el top 5 a lo largo del año. Aunque le faltó el ritmo sostenido para luchar por la corona, demostró ser el piloto más letal de la marca del rayo."
+        },
+        {
+        "year": 2001,
+        "team": "OPC Team Holzer",
+        "car": "Opel Astra V8 Coupé 2001",
+        "championshipPosition": 9,
+        "points": 41,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "El 2001 fue una pesadilla para Fonsi. Pasar de ser el rey absoluto en el 2000 a un noveno puesto con apenas 41 puntos es un golpe durísimo a su prestigio. Nunca encontró el ritmo del nuevo Opel Astra y se vio superado por su compañero Fava. Una temporada para el olvido."
+        }
+      ]
+    },
+    {
+      "id": "daniel-barrientos",
+      "name": "Daniel Barrientos",
+      "country": "CO",
+      "debut": 2000,
+      "helmet": "assets/helmets/barrientos.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Opel Team Phoenix",
+        "car": "Opel Astra V8 Coupé DTM 2000",
+        "championshipPosition": 12,
+        "points": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Promesas esfumadas demasiado pronto. Parecía que iba a ser un serio contendiente tras un excelente quinto puesto en la difícil fecha inaugural. Sin embargo, ese resultado terminó siendo su techo absoluto. A partir de ahí, se hundió en las batallas del mediopelotón, sufriendo para encontrar el balance del coche y apenas arañando un par de séptimos puestos en la recta final del calendario."
+        },
+        {
+        "year": 2001,
+        "team": "OPC Team Phoenix",
+        "car": "Opel Astra V8 Coupé 2001",
+        "championshipPosition": 21,
+        "points": 3,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Barrientos fue una sombra de lo que se esperaba. Con un Opel oficial del Team Phoenix, solo pudo sumar 3 puntos al final del campeonato."
+        }
+      ]
+    },
+    {
+      "id": "diego-fernandez",
+      "name": "Diego Fernandez",
+      "country": "ES",
+      "debut": 2000,
+      "helmet": "assets/helmets/dfernandez.png",
+      "careerHighlight1": "- 8º en 2000",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Warsteiner AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2000",
+        "championshipPosition": 8,
+        "points": 47,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Una campaña que se desinfló lentamente. Empezó marcando territorio con actuaciones sólidas y un podio en A1-Ring que lo posicionaban como un animador fijo del torneo. Sin embargo, a medida que avanzaba el calendario, el piloto de Warsteiner fue perdiendo terreno y viéndose superado por el empuje de sus rivales. Cerró el año lejos de la brillantez que exhibió en el arranque."
+        },
+        {
+        "year": 2001,
+        "team": "Service 24h AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2000",
+        "championshipPosition": 12,
+        "points": 15,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "En un coche con menos apoyo técnico, Fernandez hizo lo que pudo. Sus 15 puntos saben a poco para un piloto de su calibre, pero el 5º puesto en Donington demostró que aún tiene chispazos de aquel piloto aguerrido de antaño."
+        }
+      ]
+    },
+    {
+      "id": "fabian-vazquez",
+      "name": "Fabian Vazquez",
+      "country": "CO",
+      "debut": 2000,
+      "helmet": "assets/helmets/vazquez.png",
+      "careerHighlight1": "- 7º en 2000",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Abt Sportsline",
+        "car": "Abt-Audi TT-R 2000",
+        "championshipPosition": 7,
+        "points": 52,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "El auténtico milagro de Abt Sportsline. La primera mitad del año fue un calvario, reflejando las carencias del TT-R privado con múltiples abandonos y finales en la cola del pelotón. Pero la recta final fue de ensueño: encadenó dos segundos lugares y una heroica e inesperada victoria en Nürburgring. Se transformó en la sorpresa absoluta del campeonato, salvando el honor de Audi con una remontada histórica."
+        },
+        {
+        "year": 2001,
+        "team": "OPC Team Euroteam",
+        "car": "Opel Astra V8 Coupé 2000",
+        "championshipPosition": 20,
+        "points": 3,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Al igual que su compañero Bertolotti, Vazquez sufrió el declive del Euroteam. 3 puntos en toda la temporada son un castigo excesivo para un piloto que puso voluntad pero no tuvo coche."
+        }
+      ]
+    },
+    {
+      "id": "federico-schuin",
+      "name": "Federico Schuin",
+      "country": "AR",
+      "debut": 2000,
+      "helmet": "assets/helmets/schuin.png",
+      "careerHighlight1": "🥇 Campeón 2000",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "D2 AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2000",
+        "championshipPosition": 1,
+        "points": 143,
+        "wins": 4,
+        "podiums": 8,
+        "poles": 3,
+        "fastestLaps": 3,
+        "races": 10,
+        "summary": "El indiscutible monarca de la temporada. Schuin dominó con puño de hierro a bordo de su D2 AMG Mercedes, marcando el ritmo desde el inicio al llevarse las dos primeras victorias en Hockenheim. Su aplastante consistencia y cuatro triunfos en total lo mantuvieron inalcanzable en la cima. Un bache en la segunda cita de Oschersleben fue apenas un espejismo en un año casi perfecto, coronándose campeón con holgura."
+        },
+        {
+        "year": 2001,
+        "team": "D2 AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2001",
+        "championshipPosition": 1,
+        "points": 126,
+        "wins": 3,
+        "podiums": 6,
+        "poles": 6,
+        "fastestLaps": 3,
+        "races": 10,
+        "summary": "Tras quedarse a las puertas de la gloria en el año 2000, Schuin regresó con una sed de victoria insaciable. Su temporada fue un ejercicio de madurez; no solo fue rápido, sino inteligente. Con 126 puntos y victorias clave en Sachsenring y Oschersleben, supo cuándo atacar y cuándo conservar. Se quitó la espina del año pasado y demostró que es uno de los pilotos más completos."
+        }
+      ]
+    },
+    {
+      "id": "gabriel-fava",
+      "name": "Gabriel Fava",
+      "country": "AR",
+      "debut": 2000,
+      "helmet": "assets/helmets/fava.png",
+      "careerHighlight1": "- 6º en 2000",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Opel Team Holzer",
+        "car": "Opel Astra V8 Coupé DTM 2000",
+        "championshipPosition": 6,
+        "points": 56,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "El trabajador silencioso de la parrilla. Sin acaparar los grandes titulares ni pisar el escalón más alto del podio, Fava firmó un año de extrema regularidad. Su capacidad para meter el Astra V8 Coupé en la zona de puntos constantemente fue vital para las aspiraciones estructurales de su equipo. Solo la falta de un pico de rendimiento brillante le impidió pelear entre los cinco mejores de la general."
+        },
+        {
+        "year": 2001,
+        "team": "OPC Team Holzer",
+        "car": "Opel Astra V8 Coupé 2001",
+        "championshipPosition": 5,
+        "points": 66,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 0,
+        "fastestLaps": 2,
+        "races": 10,
+        "summary": "Fue el mejor representante de Opel con 66 puntos. Tuvo un cierre de campeonato iluminado subiendo al podio consecutivamente en Nürburgring y el A1-Ring, y consiguiendo su primera victoria en Hockenheimring. Tres abandonos pesaron demasiado en su casillero."
+        }
+      ]
+    },
+    {
+      "id": "isaac-moreno",
+      "name": "Isaac Moreno",
+      "country": "EC",
+      "debut": 2000,
+      "helmet": "assets/helmets/moreno.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Opel Team Phoenix",
+        "car": "Opel Astra V8 Coupé DTM 2000",
+        "championshipPosition": 13,
+        "points": 10,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "El oportunista del cierre de telón. Pasó la inmensa mayor parte de la temporada sumergido en el anonimato de las posiciones traseras, lidiando con los marcados límites de su máquina y sumando un par de abandonos. Sin embargo, guardó su mejor carta para el final absoluto: un espectacular quinto puesto en la última carrera rescató su año y le permitió escalar posiciones en la general in extremis."
+        },
+        {
+        "year": 2001,
+        "team": "Service 24h AMG-Mercedes / OPC Team Phoenix",
+        "car": "AMG-Mercedes CLK-DTM 2000 / Opel Astra V8 Coupé 2000",
+        "championshipPosition": 14,
+        "points": 8,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Empezó en Mercedes y terminó el año con un Opel del Team Phoenix. Logró 8 puntos en una temporada caótica donde el cambio de aires en la última ronda en Hockenheim no sirvió para maquillar un año muy flojo."
+        }
+      ]
+    },
+    {
+      "id": "javier-valera",
+      "name": "Javier Valera",
+      "country": "ES",
+      "debut": 2000,
+      "helmet": "assets/helmets/jvalera.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Abt Sportsline",
+        "car": "Abt-Audi TT-R 2000",
+        "championshipPosition": 18,
+        "points": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 1,
+        "races": 4,
+        "summary": "Eficacia probada en tiempo récord. Su temporada estuvo marcada por la falta de rodaje, disputando apenas cuatro rondas del calendario total. Pese a la evidente desventaja de kilometraje frente al resto, deslumbró con un brillante séptimo lugar en la segunda visita a Nürburgring. Demostró que, con un asiento a tiempo completo, podría haber sido una pieza fundamental."
+        },
+        {
+        "year": 2001,
+        "team": "Team Abt Sportsline Junior",
+        "car": "Audi TT-R DTM 2001",
+        "championshipPosition": 22,
+        "points": 2,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 7,
+        "summary": "Participó en las primeras siete rondas con resultados mediocres, logrando solo 2 puntos. Fue reemplazado por Guerrero, quien en tres carreras hizo mucho más que él en siete. Duro golpe a su carrera."
+        }
+      ]
+    },
+    {
+      "id": "joao-falico",
+      "name": "Joao Falico",
+      "country": "BR",
+      "debut": 2000,
+      "helmet": "assets/helmets/falico.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Service 24h AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2000",
+        "championshipPosition": 19,
+        "points": 4,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "El eslabón más débil de la marca alemana. Contar con una estructura de soporte implicaba un desafío mayor frente a los equipos oficiales, pero Falico jamás logró acercarse a los límites del CLK. Su año transcurrió lejos de los focos y de las luchas importantes, encontrando su única alegría real con un humilde octavo puesto en la primera carrera de Nürburgring."
+        },
+        {
+        "year": 2001,
+        "team": "OPC Team Phoenix",
+        "car": "Opel Astra V8 Coupé 2000",
+        "championshipPosition": 23,
+        "points": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 9,
+        "summary": "Increíble pero cierto: Falico corrió 9 de las 10 carreras con un Opel Phoenix y terminó con 0 puntos. Un rendimiento pauperrimo que seguramente le cueste el asiento para la próxima temporada."
+        }
+      ]
+    },
+    {
+      "id": "juan-manuel-robaina",
+      "name": "Juan Manuel Robaina",
+      "country": "UY",
+      "debut": 2000,
+      "helmet": "assets/helmets/robaina.png",
+      "careerHighlight1": "- 10º en 2000",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Warsteiner AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2000",
+        "championshipPosition": 10,
+        "points": 27,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0,
+        "fastestLaps": 1,
+        "races": 10,
+        "summary": "La gran decepción frente a las expectativas. Se esperaba mucho más de él al mando de un CLK-DTM de Warsteiner, pero la fortuna y la consistencia le dieron la espalda de forma temprana. Logró rescatar su orgullo con un valioso podio en Lausitzring, pero una alarmante cantidad de abandonos cortó de raíz cualquier ritmo competitivo. Terminó el año muy por debajo de los estándares exigidos."
+        },
+        {
+        "year": 2001,
+        "team": "Warsteiner AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2001",
+        "championshipPosition": 6,
+        "points": 64,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Sumó 64 puntos sin ganar una sola carrera, basando su éxito en podios y puestos de vanguardia. Fue la pieza clave para que Mercedes dominara el campeonato de marcas, aunque le faltó esa velocidad para subir al escalón más alto."
+        }
+      ]
+    },
+    {
+      "id": "leonardo-ruiz",
+      "name": "Leonardo Ruiz",
+      "country": "AR",
+      "debut": 2000,
+      "helmet": "assets/helmets/ruiz.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Service 24h AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2000",
+        "championshipPosition": 21,
+        "points": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 4,
+        "summary": "Entró en la ronda 7 para sustituir a Arevalo. Aunque mostró destellos de velocidad, su falta de adaptación al CLK en mitad de temporada le impidió sumar puntos, con un 11º puesto en Donington como mejor marca."
+        }
+      ]
+    },
+    {
+      "id": "marco-zamora",
+      "name": "Marco Zamora",
+      "country": "VE",
+      "debut": 2000,
+      "helmet": "assets/helmets/zamora.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Original-Teile AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2000",
+        "championshipPosition": 11,
+        "points": 23,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 1,
+        "races": 10,
+        "summary": "Una pesadilla de la que logró despertar a tiempo. Su arranque de temporada fue catastrófico, acumulando tres abandonos en las primeras cuatro fechas que encendieron las alarmas en el garaje. Soportó la presión y logró enderezar el rumbo en la segunda mitad, maquillando las estadísticas con un meritorio cuarto lugar en Donington Park y cerrando el año de forma decorosa."
+        },
+        {
+        "year": 2001,
+        "team": "Eschmann AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2001",
+        "championshipPosition": 7,
+        "points": 60,
+        "wins": 2,
+        "podiums": 2,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Zamora firmó una temporada de ensueño para un equipo satélite. Sus victorias en Donington y Nürburgring fueron auténticos golpes de autoridad que dejaron en evidencia a varios pilotos oficiales. Con 60 puntos, demostró que el CLK en sus manos es un arma de destrucción masiva."
+        }
+      ]
+    },
+    {
+      "id": "matias-sena",
+      "name": "Matias Sena",
+      "country": "UY",
+      "debut": 2000,
+      "helmet": "assets/helmets/sena.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Abt Sportsline",
+        "car": "Abt-Audi TT-R 2000",
+        "championshipPosition": 15,
+        "points": 7,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "El arduo aprendizaje de la perseverancia. Pilotar el Audi privado demostró ser un reto colosal frente a las potencias oficiales. Sena se batió el cobre en el fondo de la parrilla durante meses, priorizando ver la bandera a cuadros. Su premio al esfuerzo y a la constancia llegó en el tercio final de la temporada, donde logró sumar puntos valiosos enlazando tres top 10 de forma consecutiva."
+        },
+        {
+        "year": 2001,
+        "team": "Eschmann AMG Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2001",
+        "championshipPosition": 13,
+        "points": 9,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Sumar solo 9 puntos cuando tu compañero de equipo gana dos carreras es una estadística demoledora. Sena nunca estuvo cómodo con el coche y pasó gran parte del año navegando en la intrascendencia."
+        }
+      ]
+    },
+    {
+      "id": "martin-acuña",
+      "name": "Martin Acuña",
+      "country": "AR",
+      "debut": 2000,
+      "helmet": "assets/helmets/acuña.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Opel Team Irmscher",
+        "car": "Opel Astra V8 Coupé DTM 2000",
+        "championshipPosition": 14,
+        "points": 10,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Velocidad opacada por la fragilidad. El representante del Opel Team Irmscher exhibió un ritmo muy interesante, logrando puntuar fuerte en A1-Ring y colándose sexto en Lausitzring. Por desgracia, la endeblez de su mecánica lo castigó sin piedad, condenándolo a sumar cuatro dolorosos abandonos que lastraron por completo sus estadísticas a final de temporada."
+        },
+        {
+        "year": 2001,
+        "team": "Warsteiner AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2001",
+        "championshipPosition": 11,
+        "points": 25,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Tras su gran año 2000 donde incluso ganó una carrera, Acuña se desinfló en 2001. Con solo 25 puntos, estuvo lejos de la pelea por los podios. Mercedes esperaba mucho más de él, y su temporada se resume en una lucha constante por arañar puntos en la zona media."
+        }
+      ]
+    },
+    {
+      "id": "mauricio-guerrero",
+      "name": "Mauricio Guerrero",
+      "country": "MX",
+      "debut": 2001,
+      "helmet": "assets/helmets/guerrero.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2001,
+        "team": "Team Abt Sportsline Junior",
+        "car": "Audi TT-R DTM 2001",
+        "championshipPosition": 15,
+        "points": 8,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 3,
+        "summary": "Solo necesitó tres carreras para sumar 8 puntos y superar a pilotos que corrieron todo el año. Su sexto puesto en Nürburgring dejó a más de uno con la boca abierta."
+        }
+      ]
+    },
+    {
+      "id": "mick-fernandez",
+      "name": "Mick Fernandez",
+      "country": "AR",
+      "debut": 2001,
+      "helmet": "assets/helmets/mfernandez.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2001,
+        "team": "Service 24h AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2000",
+        "championshipPosition": 24,
+        "points": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 4,
+        "summary": "Entró al final de la temporada para cubrir huecos. Sin tiempo para adaptarse y en un equipo modesto, su casillero quedó en 0, siendo su única misión terminar las carreras sin romper el coche."
+        }
+      ]
+    },
+    {
+      "id": "oscar-cardenas",
+      "name": "Oscar Cardenas",
+      "country": "CO",
+      "debut": 2000,
+      "helmet": "assets/helmets/oscardenas.png",
+      "careerHighlight1": "🥉 Tercero en 2000",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Original-Teile AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2000",
+        "championshipPosition": 3,
+        "points": 90,
+        "wins": 2,
+        "podiums": 3,
+        "poles": 0,
+        "fastestLaps": 1,
+        "races": 10,
+        "summary": "La revelación y el encargado de dar el golpe sobre la mesa en el equipo Original-Teile. Tras un inicio de temporada sólido pero discreto en el pelotón, desató su potencial con una brillante victoria en A1-Ring. A partir de allí, se consolidó como el 'mejor del resto' detrás de la dupla principal, sumando un segundo triunfo clave en Donington. Su tercer puesto final subraya una campaña donde fue de menos a más."
+        },
+        {
+        "year": 2001,
+        "team": "Original-Teile AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2000",
+        "championshipPosition": 17,
+        "points": 7,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Cardenas rascó 7 puntos basándose más en los abandonos ajenos que en ritmo propio. Su séptimo puesto en Sachsenring fue lo único rescatable de un año donde Mercedes no le dio material competitivo."
+        }
+      ]
+    },
+    {
+      "id": "renato-gamboni",
+      "name": "Renato Gamboni",
+      "country": "AR",
+      "debut": 2000,
+      "helmet": "assets/helmets/gamboni.png",
+      "careerHighlight1": "🥈 Subcampeón 2000",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "D2 AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2000",
+        "championshipPosition": 2,
+        "points": 113,
+        "wins": 2,
+        "podiums": 6,
+        "poles": 3,
+        "fastestLaps": 3,
+        "races": 10,
+        "summary": "El gran escudero que soñó con la gloria. Durante la primera mitad del campeonato, sus victorias consecutivas en Sachsenring y Nürburgring lo postularon como la máxima amenaza para su compañero de equipo. Sin embargo, dos amargos abandonos en Lausitzring y Donington Park sepultaron sus aspiraciones al título. Pese a ello, su excelente ritmo le aseguró un merecido subcampeonato para concretar el dominio absoluto de su escudería."
+        },
+        {
+        "year": 2001,
+        "team": "Team Abt Sportsline",
+        "car": "Audi TT-R DTM 2001",
+        "championshipPosition": 4,
+        "points": 68,
+        "wins": 2,
+        "podiums": 3,
+        "poles": 1,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Gamboni sufrió la falta de fiabilidad del Audi perdiendo consigo muchos puntos en la primera mitad del campeonato. Sus victorias en Nürburgring y Zandvoort demostraron que, cuando el coche acompaña, es letal. Terminó con 68 puntos, dejando la sensación de que, sin los problemas iniciales, habría peleado el top 3."
+        }
+      ]
+    },
+    {
+      "id": "ronal-arevalo",
+      "name": "Ronal Arevalo",
+      "country": "CO",
+      "debut": 2000,
+      "helmet": "assets/helmets/arevalo.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Service 24h AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2000",
+        "championshipPosition": 20,
+        "points": 3,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Un pasajero más en la contienda. Compartió los mismos pesares que su compañero de garaje, padeciendo constantemente la inferioridad de su montura respecto a los líderes del campeonato. Su temporada se resumió en intentar terminar las carreras, rascando un noveno y un décimo puesto de forma casi anecdótica sin lograr establecer un ritmo de carrera amenazante."
+        }
+      ]
+    },
+    {
+      "id": "sebastiano-elivar",
+      "name": "Sebastiano Elivar",
+      "country": "EC",
+      "debut": 2001,
+      "helmet": "assets/helmets/elivar.png",
+      "careerHighlight1": "8vo en 2001",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2001,
+        "team": "Team Abt Sportsline Junior",
+        "car": "Audi TT-R DTM 2001",
+        "championshipPosition": 8,
+        "points": 58,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Es sorprendente ver a un piloto 'Junior' puntuar en 8 de las 10 carreras. Con 58 puntos, Elivar fue la sombra de sus compañeros de equipo senior, demostrando una madurez inusual. Si Audi busca un líder para el futuro, lo tiene sentado en este coche."
+        }
+      ]
+    },
+    {
+      "id": "valerio-bertolotti",
+      "name": "Valerio Bertolotti",
+      "country": "IT",
+      "debut": 2000,
+      "helmet": "assets/helmets/bertolotti.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Euroteam",
+        "car": "Opel Astra V8 Coupé DTM 2000",
+        "championshipPosition": 17,
+        "points": 5,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Un paso sin huella por la parrilla. En ningún momento logró encontrar la sintonía fina con su coche, viéndose habitualmente ensombrecido por el resto de la estructura de su fabricante. Aunque rescató algunos puntos en Lausitzring y en el inicio del campeonato, su desempeño general fue demasiado pasivo para poder brillar en un entorno tan hostil y competitivo."
+        },
+        {
+        "year": 2001,
+        "team": "OPC Team Euroteam",
+        "car": "Opel Astra V8 Coupé 2000",
+        "championshipPosition": 16,
+        "points": 7,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Tras ser la revelación del 2000, Bertolotti sufrió el 'síndrome del segundo año'. Solo 7 puntos en un Euroteam que pareció haber perdido el rumbo técnico. Muy lejos de aquel piloto que ponía en aprietos a los oficiales."
+        }
+      ]
+    },
+    {
+      "id": "xabier-sanchez",
+      "name": "Xabier Sanchez",
+      "country": "ES",
+      "debut": 2000,
+      "helmet": "assets/helmets/sanchez.png",
+      "careerHighlight1": "",
+      "careerHighlight2": "",
+      "careerHighlight3": "",
+      "career": [
+        {
+        "year": 2000,
+        "team": "Abt Sportsline",
+        "car": "Abt-Audi TT-R 2000",
+        "championshipPosition": 21,
+        "points": 0,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 9,
+        "summary": "Una campaña para el olvido y sin consuelo. Las ausencias puntuales en el calendario y un coche seriamente mermado en competitividad conformaron una tormenta perfecta de la que nunca pudo escapar. Se despidió del año como el único piloto incapaz de sumar puntos, teniendo un duodécimo puesto como su límite absoluto en una temporada que fungió puramente como banco de pruebas."
+        },
+        {
+        "year": 2001,
+        "team": "Original-Teile AMG-Mercedes",
+        "car": "AMG-Mercedes CLK-DTM 2000",
+        "championshipPosition": 19,
+        "points": 3,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0,
+        "fastestLaps": 0,
+        "races": 10,
+        "summary": "Sanchez pasó por el 2001 sin pena ni gloria. 3 puntos logrados en Donington son un botín paupérrimo para un piloto que lleva tiempo en la categoría y no termina de dar el salto de calidad."
+        }
+      ]
+    }
+  ]
+}
