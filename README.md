@@ -31,18 +31,33 @@ carreras ya no se usan: la página los calcula desde la tabla.
 
 ## Después de cada fecha
 
-1. Cargá los resultados en la planilla, como siempre.
-2. Desde la carpeta del repositorio:
+Cargá los resultados en la planilla, como siempre. Después elegí una de estas dos formas.
 
-   ```
-   python tools/exportar_planilla.py "ruta/a/Neo-FISA DTM.ods"
-   ```
+### Opción A: subir la planilla a GitHub (no hay que instalar nada)
 
-3. Subí los cambios a GitHub.
+1. En GitHub, entrá a la carpeta `planilla` del repositorio.
+2. Tocá **Add file** y después **Upload files**.
+3. Arrastrá tu planilla `.ods` (si ya había una, se reemplaza) y tocá **Commit changes**.
 
-El exportador no necesita instalar nada. Si un año del repositorio tiene más
-fechas corridas que la planilla, no lo pisa (para no perder datos por usar una
-copia vieja). Para pisarlo igual, agregá `--forzar`.
+GitHub lee la planilla y actualiza los resultados de la página solo, en uno o
+dos minutos. Lo podés seguir en la pestaña **Actions**. Ojo: como el
+repositorio es público, la planilla queda visible para quien entre.
+
+### Opción B: en tu computadora con Windows
+
+La primera vez, instalá Python desde https://www.python.org/downloads/ (al
+instalar, marcá la casilla **Add python.exe to PATH**).
+
+1. En la carpeta del repositorio, arrastrá tu planilla `.ods` y soltala sobre `exportar.bat`.
+2. Se abre una ventana negra que dice qué temporadas actualizó. Apretá una tecla para cerrarla.
+3. Subí a GitHub los archivos de la carpeta `data/seasons`.
+
+### Qué hace el exportador
+
+Lee cada hoja con nombre de año (2000, 2001, ...) y escribe
+`data/seasons/AAAA.json`. Si un año del repositorio tiene más fechas corridas
+que la planilla, no lo pisa, para no perder datos por usar una copia vieja.
+Para pisarlo igual: `python tools/exportar_planilla.py planilla.ods --forzar`.
 
 ## Cascos
 

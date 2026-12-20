@@ -1,0 +1,42 @@
+# Cuando subís la planilla (.ods) a la carpeta "planilla", GitHub corre el
+# exportador y guarda los resultados en data/seasons. No hace falta instalar nada.
+name: Exportar planilla
+
+on:
+  push:
+    paths:
+      - "planilla/*.ods"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  exportar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Leer la planilla y generar los datos
+        run: |
+          for f in planilla/*.ods; do
+            [ -e "$f" ] || continue
+            echo "Exportando $f"
+            python tools/exportar_planilla.py "$f"
+          done
+
+      - name: Guardar los resultados en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seasons
+          if git diff --cached --quiet; then
+            echo "No hay resultados nuevos."
+          else
+            git commit -m "Resultados actualizados desde la planilla"
+            git push
+          fi
