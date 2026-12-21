@@ -72,7 +72,7 @@ function raceResult(i) {
 
 function raceList(rows, colors) {
   return `<ol class="lst">${rows.map(r => `<li>
-    <span class="ps ${colors ? DTM.cls(r.pos) : DTM.isNum(r.pos) ? "" : "ret"}">${esc(r.pos)}</span>
+    <span class="ps ${!DTM.isNum(r.pos) ? "ret" : colors ? (["", "oro", "plata", "bronce"][r.pos] || "") : ""}">${esc(r.pos)}</span>
     <img class="h" src="${DTM.helmet(r.id)}" alt="" loading="lazy">
     <span><a href="pilot.html?id=${encodeURIComponent(r.id)}">${esc(db.name(r.id))}</a>${r.team ? ` <small>- ${esc(r.team)}</small>` : ""}</span>
   </li>`).join("")}</ol>`;
