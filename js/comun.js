@@ -79,10 +79,11 @@ DTM.shell();
 DTM.load = async () => {
   const getJSON = url => fetch(url).then(r => { if (!r.ok) throw new Error(url); return r.json(); });
   const years = await getJSON("data/seasons/index.json");
-  const [seasons, texts, ficha] = await Promise.all([
+  const [seasons, texts, ficha, maps] = await Promise.all([
     Promise.all(years.map(y => getJSON(`data/seasons/${y}.json`))),
     Promise.all(years.map(y => getJSON(`data/textos/${y}.json`).catch(() => ({})))),
-    getJSON("data/drivers.json")
+    getJSON("data/drivers.json"),
+    getJSON("data/circuitos.json").catch(() => ({}))
   ]);
   const drivers = {};
   for (const d of ficha.drivers) drivers[d.id] = d;
@@ -100,12 +101,27 @@ DTM.load = async () => {
     }
   });
   seasons.sort((a, b) => a.year - b.year);
-  const db = { seasons, drivers };
+  const db = { seasons, drivers, maps };
   db.season = y => seasons.find(s => s.year == y);
   db.name = id => drivers[id]?.name || id;
   db.country = id => drivers[id]?.country;
   return db;
 };
+
+// Mapa de un circuito: primero el del año (HOC-2000), si no el general (HOC)
+DTM.circuitMap = (db, code, year) => db.maps?.[`${code}-${year}`] || db.maps?.[code] || "";
+
+// ¿El piloto corrió la fecha n según la columna Rounds? ("All", "1-3", "1, 4-6")
+DTM.runsRound = (rounds, n) => {
+  if (!rounds || /all|todas/i.test(rounds)) return true;
+  return String(rounds).split(/[,;]/).some(p => {
+    const [a, b] = p.split("-").map(x => parseInt(x, 10));
+    return !isNaN(a) && n >= a && n <= (isNaN(b) ? a : b);
+  });
+};
+
+// Equipo de un piloto en una fecha (n empieza en 1)
+DTM.teamAtRound = (s, id, n) => s.entries.find(e => e.id === id && DTM.runsRound(e.rounds, n))?.team || "";
 
 // Equipo de un piloto en una temporada
 DTM.teamOf = (s, id) => s.byId[id]?.team || "";

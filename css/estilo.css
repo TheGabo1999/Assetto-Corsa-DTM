@@ -126,6 +126,26 @@ tr.lead td.pos { color: var(--yel); }
 .trk li img { width: 26px; height: 26px; object-fit: contain; }
 .trk li em { font-style: normal; color: var(--mut); width: 5.5em; flex: none; }
 
+/* Carrera x Carrera */
+.rounds button { min-height: 40px; padding: 0 12px; font-size: 15px; }
+.race-t { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 28px; font-weight: 800; margin-top: 8px; }
+.race-t small { font: 400 15px Barlow, sans-serif; color: var(--mut); }
+.race { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 3vw, 36px); margin-top: 16px; align-items: start; }
+@media (max-width: 1000px) { .race { grid-template-columns: repeat(2, minmax(0, 1fr)); } .race .map { grid-column: 1 / -1; } }
+@media (max-width: 640px) { .race { grid-template-columns: 1fr; } }
+.race .map { margin: 0; min-height: 220px; display: grid; place-items: center; padding: 18px; border-radius: 10px; background: radial-gradient(circle at 50% 45%, #2a2f35, var(--bg) 75%); }
+.race .map img { width: 100%; max-height: 380px; object-fit: contain; }
+.race .map figcaption { font: 800 30px "Barlow Condensed", sans-serif; text-align: center; color: #5f656d; }
+.race .map figcaption small { display: block; font: 400 14px Barlow, sans-serif; color: var(--mut); }
+.lst { list-style: none; margin: 10px 0 0; padding: 0; }
+.lst li { display: flex; align-items: center; gap: 10px; padding: 4px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.lst .ps { flex: none; width: 2.4em; height: 28px; display: grid; place-items: center; border-radius: 3px; background: var(--panel2); font: 800 17px "Barlow Condensed", sans-serif; }
+.lst .ps.ret { background: transparent; font: 600 13px Barlow, sans-serif; }
+.lst img.h { width: 30px; height: 30px; }
+.lst a { font-weight: 600; text-decoration: none; }
+.lst a:hover { text-decoration: underline; }
+.lst small { color: var(--mut); font-size: 14px; }
+
 /* Temporadas */
 .cols { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(20px, 4vw, 56px); margin-top: 20px; }
 @media (max-width: 860px) { .cols { grid-template-columns: 1fr; } }

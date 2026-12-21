@@ -1,11 +1,11 @@
 // =============================================
-// RESULTADOS: tabla, pelea por el título, equipos, compañeros y circuitos
+// RESULTADOS: tabla, carrera x carrera, pelea por el título, equipos, compañeros y circuitos
 // =============================================
 {
 const { $, esc } = DTM;
 const COLORS = ["#e10600", "#f5c400", "#3b82f6", "#a78bfa", "#14b8a6", "#f472b6", "#fb923c", "#94a3b8"];
 const makerColor = m => /Merc/i.test(m) ? "#aeb4bb" : /Opel/i.test(m) ? "#f5c400" : /Audi/i.test(m) ? "#e10600" : /BMW/i.test(m) ? "#3b82f6" : "#6b7280";
-let db, S, hi = new Set();
+let db, S, hi = new Set(), ronda = 0;
 
 function render() {
   const main = $("main");
@@ -17,7 +17,8 @@ function render() {
     html += `<h2>Inscriptos ${S.year}</h2><div class="scroll"><table><thead><tr><th>N.º</th><th style="text-align:left">Piloto</th><th style="text-align:left">Equipo</th><th style="text-align:left">Auto</th></tr></thead><tbody>
       ${S.entries.map(e => `<tr><td>${esc(e.number)}</td><td class="dr">${DTM.driverLink(db, e.id)}</td><td style="text-align:left">${esc(e.team)}</td><td style="text-align:left">${esc(e.car)}</td></tr>`).join("")}
       </tbody></table></div></div></section>`;
-    main.innerHTML = html + circuitsSection();
+    main.innerHTML = html + raceSection() + circuitsSection();
+    raceEvents();
     return;
   }
 
@@ -30,6 +31,7 @@ function render() {
       </tbody></table></div>
     <div class="legend"><span><i class="p1"></i>Ganador</span><span><i class="p2"></i>2.º</span><span><i class="p3"></i>3.º</span><span><i class="pt"></i>En los puntos</span><span class="ret">Ret = abandono</span><span>– = no corrió</span></div>
   </div></section>
+  ${raceSection()}
 
   <section class="band alt"><div class="wrap">
     <h2>La pelea por el título ${S.year}</h2>
@@ -52,7 +54,65 @@ function render() {
 
   main.innerHTML = html + circuitsSection();
   hi = new Set(S.standings.slice(0, 4).map(d => d.id));
-  chips(); draw(); teams(); duels();
+  raceEvents(); chips(); draw(); teams(); duels();
+}
+
+// ---------- Carrera x Carrera ----------
+// Parrilla (sale de la hoja Parrillas de la planilla) y resultado de cada fecha
+const gridOf = i => S.grids?.[i] || [];
+const raced = i => S.standings.some(d => d.results[i] !== "" && d.results[i] != null);
+const hasRace = i => gridOf(i).length > 0 || raced(i);
+
+function raceResult(i) {
+  const ran = S.standings.filter(d => d.results[i] !== "" && d.results[i] != null);
+  const fin = ran.filter(d => DTM.isNum(d.results[i])).sort((a, b) => a.results[i] - b.results[i]);
+  const out = ran.filter(d => !DTM.isNum(d.results[i]));
+  return [...fin, ...out].map(d => ({ pos: d.results[i], id: d.id, team: DTM.teamAtRound(S, d.id, i + 1) || DTM.teamOf(S, d.id) }));
+}
+
+function raceList(rows, colors) {
+  return `<ol class="lst">${rows.map(r => `<li>
+    <span class="ps ${colors ? DTM.cls(r.pos) : DTM.isNum(r.pos) ? "" : "ret"}">${esc(r.pos)}</span>
+    <img class="h" src="${DTM.helmet(r.id)}" alt="" loading="lazy">
+    <span><a href="pilot.html?id=${encodeURIComponent(r.id)}">${esc(db.name(r.id))}</a>${r.team ? ` <small>- ${esc(r.team)}</small>` : ""}</span>
+  </li>`).join("")}</ol>`;
+}
+
+function raceSection() {
+  const idx = S.rounds.map((_, i) => i).filter(hasRace);
+  if (!idx.length) return "";
+  if (!hasRace(ronda)) ronda = idx[idx.length - 1];
+  return `<section class="band alt" id="carrera"><div class="wrap">
+    <h2>Carrera x Carrera ${S.year}</h2>
+    <div class="years rounds" id="rounds" role="group" aria-label="Fecha">
+      ${S.rounds.map((r, i) => `<button data-i="${i}" ${hasRace(i) ? "" : "disabled"} aria-pressed="${i === ronda}">${i + 1}. ${esc(r.code)}</button>`).join("")}
+    </div>
+    <div id="race"></div>
+  </div></section>`;
+}
+
+function raceEvents() {
+  const el = $("rounds"); if (!el) return;
+  el.onclick = e => {
+    const b = e.target.closest("button[data-i]");
+    if (!b || b.disabled) return;
+    ronda = +b.dataset.i;
+    el.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    drawRace();
+  };
+  drawRace();
+}
+
+function drawRace() {
+  const i = ronda, r = S.rounds[i], name = DTM.trackName(r.code), map = DTM.circuitMap(db, r.code, S.year);
+  const grid = gridOf(i).map(g => ({ pos: g.pos, id: g.id, team: DTM.teamAtRound(S, g.id, i + 1) || g.team }));
+  const res = raceResult(i);
+  $("race").innerHTML = `<h3 class="race-t">${DTM.flag(r.country)} ${esc(name)} <small>Fecha ${i + 1} de ${S.rounds.length}</small></h3>
+    <div class="race">
+      <figure class="map">${map ? `<img src="${esc(map)}" alt="Mapa del circuito de ${esc(name)}">` : `<figcaption>${esc(name)}<small>Sin mapa cargado</small></figcaption>`}</figure>
+      <div><h3>Parrilla de salida</h3>${grid.length ? raceList(grid, false) : `<p class="note">No hay parrilla guardada para esta fecha.</p>`}</div>
+      <div><h3>Resultado</h3>${res.length ? raceList(res, true) : `<p class="note">Todavía no se corrió.</p>`}</div>
+    </div>`;
 }
 
 function chips() {
@@ -166,7 +226,8 @@ DTM.load().then(data => {
   const withData = db.seasons.filter(s => s.started);
   const wanted = db.season(DTM.param("y"));
   S = wanted || withData[withData.length - 1] || db.seasons[0];
-  DTM.yearButtons($("years"), db, S.year, y => { S = db.season(y); render(); });
+  ronda = -1;
+  DTM.yearButtons($("years"), db, S.year, y => { S = db.season(y); ronda = -1; render(); });
   render();
   const ro = new ResizeObserver(() => draw());
   ro.observe(document.body);

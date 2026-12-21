@@ -8,7 +8,7 @@ Página con el histórico del campeonato Neo-FISA DTM, simulado en Assetto Corsa
 | --- | --- |
 | `index.html` | Portada, campeones, cómo terminó la última temporada y la próxima |
 | `seasons.html` | Relato de cada temporada, los autos, los equipos y los pilotos |
-| `results.html` | Tabla carrera por carrera, pelea por el título, equipos y marcas, compañeros y ganadores por circuito |
+| `results.html` | Tabla de la temporada, Carrera x Carrera (mapa, parrilla y resultado de cada fecha), pelea por el título, equipos y marcas, compañeros y ganadores por circuito |
 | `drivers.html` | Todos los pilotos, con buscador |
 | `pilot.html?id=...` | Ficha de cada piloto |
 | `history.html` | Campeones año por año, récords y títulos |
@@ -21,7 +21,8 @@ posiciones y récords se calculan solos a partir de la tabla de resultados.
 
 | Archivo | Qué tiene | Cómo se actualiza |
 | --- | --- | --- |
-| `data/seasons/AAAA.json` | Fechas, inscriptos y resultados de cada carrera | Lo genera el exportador desde la planilla |
+| `data/seasons/AAAA.json` | Fechas, inscriptos, resultados y parrilla de cada carrera | Lo genera el exportador desde la planilla |
+| `data/circuitos.json` | Mapas de circuitos disponibles | Lo genera GitHub al subir un mapa a `assets/mapas` |
 | `data/seasons/index.json` | Lista de temporadas que muestra la página | Lo genera el exportador |
 | `data/textos/AAAA.json` | Textos escritos a mano: relato, autos, resúmenes de cada piloto, equipos con sus imágenes | A mano |
 | `data/drivers.json` | Ficha de cada piloto: país, debut, casco, destacados, poles y vueltas rápidas por año | A mano |
@@ -58,6 +59,32 @@ Lee cada hoja con nombre de año (2000, 2001, ...) y escribe
 `data/seasons/AAAA.json`. Si un año del repositorio tiene más fechas corridas
 que la planilla, no lo pisa, para no perder datos por usar una copia vieja.
 Para pisarlo igual: `python tools/exportar_planilla.py planilla.ods --forzar`.
+
+## Carrera x Carrera
+
+En Resultados, cada fecha muestra el mapa del circuito, la parrilla de salida y
+el resultado, con el casco, el piloto y el equipo.
+
+**Parrillas.** La planilla guarda cada clasificación simulada en la hoja
+`Parrillas` (módulo de macros `Parrillas`, que la llena sola si SimulateQualy
+llama a `GuardarParrillaSinAviso`). La parrilla va a la primera fecha de la
+temporada que todavía no tiene resultados; si simulás de nuevo la misma fecha,
+se reemplaza. El exportador la lee junto con los resultados, así que no hay
+que hacer nada más: subí la planilla como siempre.
+
+**Resultado.** Sale de la tabla de la temporada (las posiciones de esa fecha);
+los abandonos van al final.
+
+**Mapas.** Subí la imagen a `assets/mapas` con el código del circuito que usa
+la planilla como nombre: `HOC.png`, `OSC.png`, `A1R.png`... Si un circuito
+cambió de trazado, agregá el año desde el que vale: `HOC-2002.png`. Sirven
+`.png`, `.jpg`, `.webp` y `.svg`. GitHub prepara la versión liviana
+(`assets/circuitos`) y la lista `data/circuitos.json` en uno o dos minutos.
+Si una fecha no tiene mapa, se muestra el nombre del circuito.
+
+Una opción práctica: el contorno que trae cada pista de Assetto Corsa, en
+`content/tracks/<pista>/ui/outline.png` (o `ui/<trazado>/outline.png` si la
+pista tiene varios trazados).
 
 ## Simulaciones anteriores
 

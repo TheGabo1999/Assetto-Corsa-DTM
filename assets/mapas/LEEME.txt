@@ -1,0 +1,4 @@
+Subí acá los mapas de los circuitos, con el código de la planilla como nombre:
+HOC.png, OSC.png, A1R.png, SAC.png, NUR.png, LAU.png, DON.png, ZAN.png, ...
+Si un circuito cambió de trazado, agregá el año desde el que vale: HOC-2002.png.
+GitHub prepara solo la versión que usa la página (assets/circuitos).

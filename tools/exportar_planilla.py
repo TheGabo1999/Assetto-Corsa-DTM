@@ -7,6 +7,8 @@ Qué hace:
   - Lee cada hoja cuyo nombre es un año (2000, 2001, ...).
   - Toma la lista de inscriptos (marca, auto, equipo, número, piloto) y la
     clasificación carrera por carrera (posiciones, Ret y puntos).
+  - Si la planilla tiene la hoja "Parrillas" (la llena la macro GuardarParrilla),
+    agrega la parrilla de salida de cada fecha.
   - Escribe data/seasons/AAAA.json y actualiza data/seasons/index.json.
 
 No toca los textos escritos a mano (data/textos/AAAA.json) ni data/drivers.json.
@@ -106,6 +108,26 @@ def temporada(rows, anio):
     return {'year': anio, 'rounds': fechas, 'roundsPlayed': corridas, 'entries': inscriptos, 'standings': tabla}
 
 
+def parrillas(raiz):
+    """Hoja Parrillas: Año | Fecha | Circuito | Pos | Piloto | Equipo.
+    Devuelve {año: {fecha: [ {pos, id, name, country, team}, ... ]}}."""
+    hoja = next((t for t in raiz.iter(T + 'table') if t.get(T + 'name') == 'Parrillas'), None)
+    if hoja is None:
+        return {}
+    out = {}
+    for r in grid(hoja, maxc=6, maxr=5000)[1:]:
+        anio, fecha, pos, piloto = celda(r, 0), celda(r, 1), celda(r, 3), celda(r, 4)
+        if not (re.fullmatch(r'\d{4}', anio) and re.fullmatch(r'\d+', fecha) and re.fullmatch(r'\d+', pos) and piloto):
+            continue
+        nombre, pais = separar_nombre(piloto)
+        fila = {'pos': int(pos), 'id': slug(nombre), 'name': nombre, 'country': pais, 'team': celda(r, 5)}
+        out.setdefault(int(anio), {}).setdefault(int(fecha), []).append(fila)
+    for fechas in out.values():
+        for lista in fechas.values():
+            lista.sort(key=lambda d: d['pos'])
+    return out
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     forzar = '--forzar' in sys.argv
@@ -114,6 +136,7 @@ def main():
         sys.exit(1)
     raiz = ET.fromstring(zipfile.ZipFile(args[0]).read('content.xml'))
     os.makedirs(OUT, exist_ok=True)
+    grillas = parrillas(raiz)
     for t in raiz.iter(T + 'table'):
         nombre = t.get(T + 'name') or ''
         if not re.fullmatch(r'\d{4}', nombre):
@@ -126,6 +149,9 @@ def main():
         if not any(d['id'] for d in s['standings']) and not s['entries']:
             print(f'{nombre}: sin pilotos cargados, la salteo')
             continue
+        # Parrilla de cada fecha (None si no se guardó)
+        g = grillas.get(int(nombre), {})
+        s['grids'] = [g.get(i + 1) for i in range(len(s['rounds']))]
         destino = os.path.join(OUT, f'{nombre}.json')
         if os.path.exists(destino) and not forzar:
             previo = json.load(open(destino, encoding='utf-8'))
@@ -134,7 +160,8 @@ def main():
                 continue
         with open(destino, 'w', encoding='utf-8') as f:
             json.dump(s, f, ensure_ascii=False, indent=1)
-        print(f'{nombre}: {len(s["standings"])} pilotos, {s["roundsPlayed"]} de {len(s["rounds"])} fechas')
+        con_grilla = sum(1 for x in s['grids'] if x)
+        print(f'{nombre}: {len(s["standings"])} pilotos, {s["roundsPlayed"]} de {len(s["rounds"])} fechas, {con_grilla} parrillas')
     anios = sorted(int(f[:4]) for f in os.listdir(OUT) if re.fullmatch(r'\d{4}\.json', f))
     with open(os.path.join(OUT, 'index.json'), 'w', encoding='utf-8') as f:
         json.dump(anios, f)

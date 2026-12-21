@@ -1,0 +1,44 @@
+# Cuando subís un mapa a assets/mapas, GitHub prepara la versión que usa la
+# sección Carrera x Carrera (assets/circuitos y data/circuitos.json).
+name: Mapas de circuitos
+
+on:
+  push:
+    paths:
+      - "assets/mapas/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guardar-en-repo
+  cancel-in-progress: false
+
+jobs:
+  circuitos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Preparar los mapas
+        run: |
+          pip install pillow
+          python tools/optimizar_circuitos.py
+
+      - name: Guardar los mapas en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/circuitos data/circuitos.json
+          if git diff --cached --quiet; then
+            echo "No hay mapas nuevos."
+          else
+            git commit -m "Mapas de circuitos actualizados"
+            git pull --rebase
+            git push
+          fi
